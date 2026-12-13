@@ -20,6 +20,8 @@ const SITE = {
   akzentfarbe: "#2B7BFF",
   dateiendung: "atlas",
   stufe: 1,
+  version: "0.3.0",
+  download: "https://github.com/The-Dragonborn11/Caerulon-Website/releases/latest/download/Caerulon-Setup.exe", // leer = Download-Knopf ausgeblendet
   formular: { modus: "mail", testversion: "", kontakt: "", firmenanfrage: "" }, // modus: mail | link | einbetten
   team: [
     { name: "Clemens R. Bruderhofer", rolle: "CEO, Entwicklung", text: "Baut den Kern: Server, PC-Client und Studios.", link: "" }
@@ -118,7 +120,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <span class="badge">In Entwicklung – Stufe <span data-feld="stufe"></span> von 5</span>
   <h1 data-feld="slogan"></h1>
   <p class="lead">Wissen direkt im Sichtfeld, eine KI, die dir gehört, und alle Geräte in einem: AR-Brille, Handy, PC und Smartwatch.</p>
-  <div class="row"><a class="btn" href="#testversion">Testversion sichern</a><a class="btn ghost" href="#firmen">Für Firmen</a><a class="btn ghost" href="demo.mp4" target="_blank" rel="noopener">▶ Demo-Video ansehen</a></div>
+  <div class="row"><a class="btn" data-download href="#testversion">⬇ Für Windows herunterladen</a><a class="btn ghost" href="#firmen">Für Firmen</a><a class="btn ghost" href="demo.mp4" target="_blank" rel="noopener">▶ Demo-Video ansehen</a></div>
 
   <h2>Drei Versprechen</h2>
   <div class="grid">
@@ -250,8 +252,14 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <!-- TESTVERSION -->
 <section class="page" id="p-testversion">
   <span class="badge">Testversion</span>
-  <h1>Sichere dir die Testversion</h1>
-  <p class="lead">Trag dich ein – wir melden uns, sobald Stufe 1 für Testnutzer bereit ist.</p>
+  <h1>Testversion herunterladen</h1>
+  <div class="hud" id="dl-box">
+    <h3>Caerulon für Windows <span class="muted">· Version <span data-feld="version"></span></span></h3>
+    <p>Frühe Testversion (Stufe 1: PC-Kern mit Studios). Windows 10 oder 11, 64 Bit.</p>
+    <p><a class="btn" data-download href="#testversion">⬇ Caerulon-Setup.exe herunterladen</a></p>
+    <p class="muted">Windows kann beim ersten Start „Der Computer wurde durch Windows geschützt“ anzeigen, weil das Programm noch nicht signiert ist. Dann auf <strong>Weitere Informationen</strong> und <strong>Trotzdem ausführen</strong> klicken.</p>
+  </div>
+  <p class="lead">Lieber benachrichtigt werden, wenn neue Versionen kommen? Trag dich ein.</p>
   <form id="f-test" data-form="testversion">
     <label>Name<input name="Name" required autocomplete="name"></label>
     <label>E-Mail<input name="E-Mail" type="email" required autocomplete="email"></label>
@@ -263,7 +271,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="hud hidden" id="danke-testversion">
     <h3>Fast geschafft</h3>
     <p>Dein Mailprogramm sollte sich mit einer vorbereiteten Nachricht öffnen – bitte dort auf <strong>Senden</strong> drücken. Klappt das nicht, schreib an <strong data-feld="mail"></strong>.</p>
-    <p><strong>Was als Nächstes passiert:</strong> Wir bestätigen deine Eintragung und schicken dir die Testversion, sobald Stufe 1 geschafft ist. Kein Newsletter, kein Spam.</p>
+    <p><strong>Was als Nächstes passiert:</strong> Wir bestätigen deine Eintragung und sagen dir Bescheid, wenn eine neue Version zum Download bereitsteht. Kein Newsletter, kein Spam.</p>
   </div>
 </section>
 
@@ -371,6 +379,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":
 
 function anwenden(){
   try{ const o = JSON.parse(localStorage.getItem("siteEdit")||"null"); if(o && new URLSearchParams(location.search).get("edit")==="1") Object.assign(SITE,o); }catch(e){}
+  document.querySelectorAll("[data-download]").forEach(el => { if (SITE.download) { el.href = SITE.download; el.setAttribute("download", ""); } });
+  if (!SITE.download) { const b = document.getElementById("dl-box"); if (b) b.classList.add("hidden"); }
   document.querySelectorAll("[data-feld]").forEach(el => { const v = SITE[el.dataset.feld] ?? ""; el.textContent = v || el.dataset.ph || ""; el.classList.toggle("ph", !v && !!el.dataset.ph); });
   document.querySelectorAll("[data-wenn]").forEach(el => el.hidden = !SITE[el.dataset.wenn]);
   document.documentElement.style.setProperty("--akzent", SITE.akzentfarbe);
