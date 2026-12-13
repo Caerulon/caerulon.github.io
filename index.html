@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050d1a">
 <title>Caerulon – Atlas</title>
 <meta name="description" content="">
 <script>
@@ -34,7 +36,7 @@ const SITE = {
 };
 </script>
 <style>
-:root{--akzent:#2B7BFF;--hell:color-mix(in srgb,var(--akzent) 45%,#bfe6ff);--bg:#050d1a;--bg2:#0a1a2e;--line:color-mix(in srgb,var(--akzent) 38%,transparent);--text:#e8f2fc;--muted:#a3bad2;--r:14px}
+:root{color-scheme:dark;--akzent:#2B7BFF;--hell:color-mix(in srgb,var(--akzent) 45%,#bfe6ff);--bg:#050d1a;--bg2:#0a1a2e;--line:color-mix(in srgb,var(--akzent) 38%,transparent);--text:#e8f2fc;--muted:#a3bad2;--r:14px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:radial-gradient(1100px 650px at 75% -10%,color-mix(in srgb,var(--akzent) 45%,transparent),transparent 60%),radial-gradient(900px 600px at -10% 60%,color-mix(in srgb,var(--akzent) 25%,transparent),transparent 60%),linear-gradient(180deg,var(--bg),#071528);background-attachment:fixed;color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
 a{color:color-mix(in srgb,var(--akzent) 60%,#fff)}
@@ -51,11 +53,12 @@ nav a:hover,nav a[aria-current]{color:var(--text);background:rgba(255,255,255,.0
 .btn{display:inline-block;background:var(--akzent);color:#fff!important;text-decoration:none;border:0;padding:11px 18px;border-radius:10px;font-weight:600;font-size:.95rem;cursor:pointer;box-shadow:0 0 24px color-mix(in srgb,var(--akzent) 45%,transparent)}
 .btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--text)!important}
 .menu{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:7px 11px;font-size:1rem}
+@supports ((-webkit-background-clip:text) or (background-clip:text)) and (color:color-mix(in srgb,red 50%,blue)){h1{background:linear-gradient(100deg,#fff 30%,var(--hell) 70%,var(--akzent));-webkit-background-clip:text;background-clip:text;color:transparent}}
 @media(max-width:860px){.logo span{font-size:1.15rem;letter-spacing:.25em}.logo img{height:40px}.menu{display:block}nav{display:none;position:absolute;top:80px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg2);border-bottom:1px solid var(--line);padding:12px 20px}nav.open{display:flex}}
 section.page{display:none;padding:56px 0 80px}section.page.on{display:block;animation:in .35s ease}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-h1{background:linear-gradient(100deg,#fff 30%,var(--hell) 70%,var(--akzent));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.15;margin:.3em 0 .25em;padding-bottom:.15em;letter-spacing:-.02em}
+h1{color:#fff;font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.15;margin:.3em 0 .25em;padding-bottom:.15em;letter-spacing:-.02em}
 h2{color:var(--hell);font-size:clamp(1.5rem,3.2vw,2.1rem);margin:2.2em 0 .6em;letter-spacing:-.01em}
 h3{margin:.2em 0 .4em;font-size:1.1rem}
 .lead{font-size:1.15rem;color:var(--muted);max-width:680px}
