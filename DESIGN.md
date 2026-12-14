@@ -1,24 +1,21 @@
 # DESIGN.md – Caerulon-Website
 
-Richtung: **Werkstatt statt Raumschiff.** Heller Papier-Hintergrund, schwarze Linien, eine blaue Akzentfarbe.
-Wirkt wie ein ehrliches Technik-Projekt (HTL), nicht wie eine generierte KI-Landingpage.
-Bewusst weggelassen: dunkler Verlauf mit Leuchten, Glow-Schatten, Verlaufstext, Pillen-Badges, gleiche Karten in Dreierreihen, Emojis als Icons.
+Richtung: **dunkles Nachtblau wie die erste Version, aber ohne KI-Effekte.**
+Behalten aus der ersten Version: Nachtblau, Akzent #2B7BFF, Logo mit leichtem Leuchten, CAERULON in Sperrschrift, Karten mit blauem Rahmen, Badge-Pille.
+Bewusst weggelassen: Verlaufstext, Eck-Klammern an Karten, starker Glow beim Darüberfahren, Riesen-Logo als Wasserzeichen, Emojis als Icons.
 
 ## Farben (CSS-Variablen in `index.html`)
 
 | Name | Wert | Rolle |
 |---|---|---|
-| `--papier` | `#f4f2ec` | Seitenhintergrund |
-| `--flaeche` | `#fbfaf7` | Formularfelder |
-| `--linie` | `#d8d3c7` | leise Trennlinien |
-| `--linie-stark` | `#16181d` | Linie über Listen, Rahmen von Zweit-Knöpfen |
-| `--tinte` | `#16181d` | Text und Überschriften |
-| `--grau` | `#565b63` | Nebentext (6,3:1 auf Papier) |
-| `--akzent` | `#1c5bd6` | nur Haupt-Knöpfe und Links (5,6:1 mit Weiß) |
-| `--gruen` | `#0b7a6e` | Status: „geht schon“, „aktuell“ |
-| `--nacht` | `#11151c` | Rahmen ums Video |
-
-Eine Akzentfarbe, nicht mehr. Kein Dunkelmodus.
+| `--papier` | `#050d1a` | Seitenhintergrund, ein leichter blauer Lichtschein oben rechts |
+| `--flaeche` | `#0a1a2e` | Formularfelder, Handy-Menü |
+| `--akzent` | `#2B7BFF` | Knöpfe, Links, Nummern |
+| `--hell` | Akzent + Hellblau | Überschriften h2/h3 |
+| `--linie` | Akzent 30 % | Rahmen, Trennlinien |
+| `--tinte` | `#e8f2fc` | Text |
+| `--grau` | `#a3bad2` | Nebentext |
+| `--gruen` | `#4fd6c0` | Status „geht schon“, „aktuell“ |
 
 ## Schrift
 
@@ -31,12 +28,12 @@ Eine Akzentfarbe, nicht mehr. Kein Dunkelmodus.
 
 - Inhalt max. 1120px, Rand 24px (Handy 18px).
 - Abschnitte: h2 mit 2,6em Abstand oben.
-- Radius überall 4px. Keine Schatten.
+- Radius 12px für Karten, 10px für Knöpfe und Felder. Nur der Haupt-Knopf und das Video haben einen leichten blauen Schein.
 
 ## Bausteine
 
-- **Knopf**: blau gefüllt = Hauptaktion (pro Bereich nur einer). Zweitaktion = schwarzer Rahmen, beim Darüberfahren schwarz gefüllt.
-- **Liste statt Karte**: Punkte bekommen eine Linie oben, keinen Kasten (`.hud`, `.liste`, `.dl`).
+- **Knopf**: blau gefüllt = Hauptaktion (pro Bereich nur einer). Zweitaktion = blauer Rahmen, transparent.
+- **Karte** (`.hud`): leicht blau getönt, blauer Rahmen. **Liste** (`.liste`, `.dl`): Zeilen mit Trennlinie, für „Was heute geht“ und Downloads.
 - **Schritte**: Nummer in Mono (01, 02, 03) über der Überschrift.
 - **Navigation**: aktive Seite mit Strich darunter; am Handy Knopf „Menü“.
 - **Video**: dunkler Rahmen mit Vorschaubild (`poster.jpg`) und Beschriftung in Mono.
