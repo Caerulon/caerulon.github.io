@@ -107,6 +107,16 @@ summary{cursor:pointer;font-weight:600}details p{color:var(--muted);margin:.6em 
 .fakten div{padding:14px 16px 14px 0}.fakten div+div{padding-left:16px;border-left:1px solid var(--line)}
 .fakten dd{margin:4px 0 0}
 @media(max-width:860px){.hero{grid-template-columns:1fr;gap:24px}.fakten{grid-template-columns:1fr 1fr}.fakten div:nth-child(3){padding-left:0;border-left:0}.fakten div:nth-child(n+3){border-top:1px solid var(--line)}}
+.funktionen{grid-template-columns:1fr 1fr}@media(max-width:760px){.funktionen{grid-template-columns:1fr}}
+.funktionen ul{list-style:none;margin:.4em 0 0;padding:0}
+.funktionen li{padding:9px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.94rem;line-height:1.45}
+.funktionen li:first-child{border-top:0}
+.funktionen li strong{color:var(--text)}
+.st{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.04em;border-radius:6px;padding:0 7px;margin-left:4px;vertical-align:1px;white-space:nowrap}
+.st.ja{color:#4fd6c0;border:1px solid color-mix(in srgb,#4fd6c0 55%,transparent)}
+.st.arbeit{color:var(--hell);border:1px solid var(--line)}
+.st.plan{color:var(--muted);border:1px dashed color-mix(in srgb,var(--muted) 50%,transparent)}
+.legende{color:var(--muted);font-size:.9rem;margin:-.2em 0 1.2em}.legende .st{margin:0 4px 0 14px}.legende .st:first-child{margin-left:0}
 footer{background:color-mix(in srgb,var(--akzent) 8%,transparent);border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
 footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 #edit{position:fixed;right:16px;bottom:16px;z-index:20;width:260px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px;display:none;gap:8px}
@@ -133,8 +143,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="hero">
     <div>
       <span class="badge">In Entwicklung – Stufe <span data-feld="stufe"></span> von 5</span>
-      <h1>Der KI-Assistent, der deinen PC für dich einrichtet.</h1>
-      <p class="lead"><strong><span data-feld="produktname"></span></strong> öffnet auf einen Satz oder eine Tastenkombination genau die Apps, Dateien, Fenster und Musik, die du gerade brauchst, und schaltet Nicht-Stören ein. Er arbeitet mit der KI, die du schon nutzt.</p>
+      <h1>Deine eigene KI: mit Avatar, Skins und Studios.</h1>
+      <p class="lead"><strong><span data-feld="produktname"></span></strong> legt sich über die KI, die du schon nutzt, und macht daraus deinen persönlichen Assistenten für PC, Handy und später die AR-Brille. Er richtet deine Arbeit auf einen Satz ein, blendet Wissen ein, wenn du es brauchst, und sieht so aus, wie du willst.</p>
       <div class="row"><a class="btn" href="#testversion">⬇ Gratis herunterladen</a><a class="btn ghost" href="#firmen">Für Firmen</a><a class="btn ghost" href="demo.mp4" target="_blank" rel="noopener">▶ Demo-Video ansehen</a></div>
       <p class="slogan" data-feld="slogan"></p>
     </div>
@@ -156,11 +166,34 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div><dt>Testversion</dt><dd>kostenlos, Version <span data-feld="version"></span></dd></div>
   </dl>
 
-  <h2>Drei Versprechen</h2>
-  <div class="grid">
-    <div class="hud"><h3>Wissen im Sichtfeld</h3><p>Der Insight-Agent blendet zum Gesagten passende Infos ein, Anlagen sind beschriftet, Notizen tauchen genau dort auf, wo sie hingehören.</p></div>
-    <div class="hud"><h3>Gehört dir</h3><p>Aussehen, Stimme und Verhalten deiner KI, dein eigener Look und deine eigenen Animationen – alles frei gestaltbar.</p></div>
-    <div class="hud"><h3>Ein Zeichen, alles steht</h3><p>Studios, Kurzbefehle und Fokusmodus öffnen per Symbol oder Satz genau das, was du gerade brauchst.</p></div>
+  <h2>Was <span data-feld="produktname"></span> kann und können soll</h2>
+  <p class="legende"><span class="st ja">Testversion</span> schon zum Ausprobieren <span class="st arbeit">in Arbeit</span> wird gerade gebaut <span class="st plan">geplant</span> kommt später</p>
+  <div class="grid funktionen">
+    <div class="hud"><h3>Ordnung und Fokus</h3><ul>
+      <li><strong>Studios</strong> <span class="st ja">Testversion</span><br>merken sich offene Apps, Dateien, Fenster und Musik und öffnen alles wieder an der richtigen Stelle</li>
+      <li><strong>Kurzbefehle</strong> <span class="st ja">Testversion</span><br>Taste, Satz oder Symbol öffnet Studios, Apps, Dateien oder Webseiten</li>
+      <li><strong>Fokusmodus</strong> <span class="st arbeit">in Arbeit</span><br>lässt nur ausgewählte Nachrichten durch, z.&nbsp;B. beim Lernen nur Teams</li>
+      <li><strong>Checklisten</strong> <span class="st ja">Testversion</span><br>am PC anlegen, am Handy abhaken, später im Blickfeld</li>
+    </ul></div>
+    <div class="hud"><h3>Deine KI, dein Look</h3><ul>
+      <li><strong>Avatar für deine KI</strong> <span class="st plan">geplant</span><br>eigenes Aussehen, eigene Stimme, eigenes Verhalten</li>
+      <li><strong>Skins</strong> <span class="st plan">geplant</span><br>wie Skins im Spiel, nur in echt durch die Brille</li>
+      <li><strong>Animationen</strong> <span class="st plan">geplant</span><br>ein Zeichen machen und eine Animation startet</li>
+      <li><strong>Likes und Reaktionen</strong> <span class="st plan">geplant</span><br>ein soziales System direkt im Alltag</li>
+    </ul></div>
+    <div class="hud"><h3>Wissen im Sichtfeld</h3><ul>
+      <li><strong>Insight-Agent</strong> <span class="st arbeit">in Arbeit</span><br>hört zu und blendet passende Infos ein, z.&nbsp;B. eine Kurzfassung zu jedem griechischen Gott</li>
+      <li><strong>Notizen an Dingen und Personen</strong> <span class="st arbeit">in Arbeit</span><br>tauchen auf, sobald du das Objekt siehst</li>
+      <li><strong>Maps</strong> <span class="st plan">geplant</span><br>Beschriftung über jedem Bauteil einer Anlage, auch durch Wände</li>
+      <li><strong>CAD-Objekte im Raum</strong> <span class="st plan">geplant</span><br>3D-Modelle frei schweben lassen</li>
+      <li><strong>Schulerweiterung</strong> <span class="st plan">geplant</span><br>erst Pflichtkurse, dann Kurse nach Interesse</li>
+    </ul></div>
+    <div class="hud"><h3>Alles verbunden</h3><ul>
+      <li><strong>Brille, Handy, PC, Smartwatch</strong> <span class="st arbeit">in Arbeit</span><br>ein Assistent auf allen Geräten, Handy-App gibt es schon</li>
+      <li><strong>Stimme</strong> <span class="st ja">Testversion</span><br>Sprachbefehle am PC, Stimmerkennung folgt</li>
+      <li><strong>Smart Home</strong> <span class="st ja">Testversion</span><br>Home Assistant schaltet mit, später automatisch, wenn du weg bist</li>
+      <li><strong>Klick-Agent</strong> <span class="st plan">geplant</span><br>erledigt Aufträge im Internet und meldet sich, wenn du z.&nbsp;B. ein Captcha lösen musst</li>
+    </ul></div>
   </div>
 
   <h2>So funktioniert’s</h2>
@@ -424,7 +457,7 @@ function anwenden(){
   document.querySelectorAll("[data-feld]").forEach(el => { const v = SITE[el.dataset.feld] ?? ""; el.textContent = v || el.dataset.ph || ""; el.classList.toggle("ph", !v && !!el.dataset.ph); });
   document.querySelectorAll("[data-wenn]").forEach(el => el.hidden = !SITE[el.dataset.wenn]);
   document.documentElement.style.setProperty("--akzent", SITE.akzentfarbe);
-  document.querySelector('meta[name="description"]').content = `${SITE.produktname} von ${SITE.firmenname}: Der KI-Assistent, der deinen PC auf einen Satz oder Tastendruck einrichtet – Apps, Dateien, Musik und Nicht-Stören. ${SITE.slogan}`;
+  document.querySelector('meta[name="description"]').content = `${SITE.produktname} von ${SITE.firmenname}: Deine eigene KI mit Avatar, Skins, Studios und Wissen im Sichtfeld – für PC, Handy und AR-Brille. ${SITE.slogan}`;
   document.getElementById("jahr").textContent = new Date().getFullYear();
   document.getElementById("stufen").innerHTML = STUFEN.map(([n,i,g],k)=>{
     const s=k+1, cls = s<SITE.stufe?"done":s===SITE.stufe?"now":"";
