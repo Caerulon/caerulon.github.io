@@ -22,7 +22,7 @@ const SITE = {
   akzentfarbe: "#2B7BFF",
   dateiendung: "atlas",
   stufe: 1,
-  version: "0.3.0",
+  version: "0.8.0",
   download: "https://github.com/caerulon/caerulon.github.io/releases/latest/download/", // Release-Ordner; leer = Download-Bereich ausgeblendet
   formular: { modus: "mail", testversion: "", kontakt: "", firmenanfrage: "" }, // modus: mail | link | einbetten
   team: [
@@ -162,7 +162,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <dl class="fakten">
     <div><dt>Läuft auf</dt><dd>Windows-PC, Android, Browser. AR-Brille folgt.</dd></div>
     <div><dt>Für</dt><dd>Schule, Studium und Büro</dd></div>
-    <div><dt>Deine Daten</dt><dd>bleiben auf deinem Rechner</dd></div>
+    <div><dt>Deine Daten</dt><dd>liegen auf deinem Rechner</dd></div>
     <div><dt>Testversion</dt><dd>kostenlos, Version <span data-feld="version"></span></dd></div>
   </dl>
 
@@ -172,25 +172,32 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="hud"><h3>Ordnung und Fokus</h3><ul>
       <li><strong>Studios</strong> <span class="st ja">Testversion</span><br>merken sich offene Apps, Dateien, Fenster und Musik und öffnen alles wieder an der richtigen Stelle</li>
       <li><strong>Kurzbefehle</strong> <span class="st ja">Testversion</span><br>Taste, Satz oder Symbol öffnet Studios, Apps, Dateien oder Webseiten</li>
-      <li><strong>Fokusmodus</strong> <span class="st arbeit">in Arbeit</span><br>lässt nur ausgewählte Nachrichten durch, z.&nbsp;B. beim Lernen nur Teams</li>
-      <li><strong>Checklisten</strong> <span class="st ja">Testversion</span><br>am PC anlegen, am Handy abhaken, später im Blickfeld</li>
+      <li><strong>Fokusmodus</strong> <span class="st ja">Testversion</span><br>lässt nur ausgewählte Nachrichten durch, z.&nbsp;B. beim Lernen nur Teams, dazu ein 25-Minuten-Timer</li>
+      <li><strong>Checklisten</strong> <span class="st ja">Testversion</span><br>eigene Listen und Spickzettel, am PC anlegen, am Handy abhaken, später im Blickfeld</li>
+      <li><strong>Notizen</strong> <span class="st ja">Testversion</span><br>schnell aufschreiben und wiederfinden</li>
     </ul></div>
     <div class="hud"><h3>Deine KI, dein Look</h3><ul>
+      <li><strong>Mit Atlas reden</strong> <span class="st ja">Testversion</span><br>eigener Name und eigene Art, am PC anfangen und am Handy weiterreden</li>
+      <li><strong>Weckwort</strong> <span class="st ja">Testversion</span><br>„Atlas, starte Lernen“, ohne etwas anzutippen</li>
       <li><strong>Avatar für deine KI</strong> <span class="st plan">geplant</span><br>eigenes Aussehen, eigene Stimme, eigenes Verhalten</li>
       <li><strong>Skins</strong> <span class="st plan">geplant</span><br>wie Skins im Spiel, nur in echt durch die Brille</li>
       <li><strong>Animationen</strong> <span class="st plan">geplant</span><br>ein Zeichen machen und eine Animation startet</li>
       <li><strong>Likes und Reaktionen</strong> <span class="st plan">geplant</span><br>ein soziales System direkt im Alltag</li>
     </ul></div>
     <div class="hud"><h3>Wissen im Sichtfeld</h3><ul>
-      <li><strong>Insight-Agent</strong> <span class="st arbeit">in Arbeit</span><br>hört zu und blendet passende Infos ein, z.&nbsp;B. eine Kurzfassung zu jedem griechischen Gott</li>
+      <li><strong>Ansehen</strong> <span class="st ja">Testversion</span><br>Bildschirm oder Foto erkennen, übersetzen, vorlesen und ausrechnen lassen</li>
+      <li><strong>Eigene Unterlagen fragen</strong> <span class="st ja">Testversion</span><br>Antworten mit Quelle aus deinen Dateien</li>
+      <li><strong>Lernmodus</strong> <span class="st ja">Testversion</span><br>Karteikarten aus PDF, Word und PowerPoint</li>
+      <li><strong>Insight-Agent</strong> <span class="st ja">Testversion</span><br>hört auf Wunsch zu und blendet passende Infos ein, z.&nbsp;B. eine Kurzfassung zu jedem griechischen Gott</li>
       <li><strong>Notizen an Dingen und Personen</strong> <span class="st arbeit">in Arbeit</span><br>tauchen auf, sobald du das Objekt siehst</li>
       <li><strong>Maps</strong> <span class="st plan">geplant</span><br>Beschriftung über jedem Bauteil einer Anlage, auch durch Wände</li>
-      <li><strong>CAD-Objekte im Raum</strong> <span class="st plan">geplant</span><br>3D-Modelle frei schweben lassen</li>
+      <li><strong>CAD-Objekte im Raum</strong> <span class="st arbeit">in Arbeit</span><br>3D-Modelle frei schweben lassen</li>
       <li><strong>Schulerweiterung</strong> <span class="st plan">geplant</span><br>erst Pflichtkurse, dann Kurse nach Interesse</li>
     </ul></div>
     <div class="hud"><h3>Alles verbunden</h3><ul>
       <li><strong>Brille, Handy, PC, Smartwatch</strong> <span class="st arbeit">in Arbeit</span><br>ein Assistent auf allen Geräten, Handy-App gibt es schon</li>
-      <li><strong>Stimme</strong> <span class="st ja">Testversion</span><br>Sprachbefehle am PC, Stimmerkennung folgt</li>
+      <li><strong>Stimme</strong> <span class="st ja">Testversion</span><br>Sprachbefehle am PC und Handy. Dass Atlas nur auf deine Stimme hört, folgt</li>
+      <li><strong>Live-Untertitel</strong> <span class="st ja">Testversion</span><br>Gesprochenes am Handy mitlesen</li>
       <li><strong>Smart Home</strong> <span class="st ja">Testversion</span><br>Home Assistant schaltet mit, später automatisch, wenn du weg bist</li>
       <li><strong>Klick-Agent</strong> <span class="st plan">geplant</span><br>erledigt Aufträge im Internet und meldet sich, wenn du z.&nbsp;B. ein Captcha lösen musst</li>
     </ul></div>
@@ -223,7 +230,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <span class="badge">Produkt</span>
   <h1>Was <span data-feld="produktname"></span> kann</h1>
   <p class="lead">Vier Bereiche – gebaut für die AR-Brille und mit Handy, PC und Smartwatch verbunden.</p>
-  <p class="note">Alles auf dieser Seite ist Konzept. Aktuell in Entwicklung: Stufe <span data-feld="stufe"></span> von 5 – siehe <a href="#roadmap">Roadmap</a>.</p>
+  <p class="note">Diese Seite zeigt das ganze Konzept. Was davon schon geht, steht mit „Testversion“ auf der <a href="#start">Startseite</a>. Aktuell in Entwicklung: Stufe <span data-feld="stufe"></span> von 5 – siehe <a href="#roadmap">Roadmap</a>.</p>
 
   <h2>Wissen im Sichtfeld</h2>
   <div class="grid">
@@ -320,9 +327,10 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <section class="page" id="p-testversion">
   <span class="badge">Testversion</span>
   <h1>Testversion herunterladen</h1>
-  <p class="lead">Frühe Testversion, Version <span data-feld="version"></span> (Stufe 1: PC-Kern mit Studios). Kostenlos.</p>
+  <p class="lead">Frühe Testversion, Version <span data-feld="version"></span> (Stufe 1: PC-Kern). Kostenlos.</p>
+  <p class="note"><strong>Neu:</strong> Atlas sieht sich Bildschirm und Fotos an, hört auf seinen Namen und antwortet Wort für Wort. Für die KI brauchst du Ollama (läuft auf deinem PC) oder einen eigenen Schlüssel für Claude. Studios, Notizen und Listen gehen auch ohne KI.</p>
   <div class="grid" id="dl-box">
-    <div class="hud"><h3>Windows</h3><p>Das Hauptprogramm mit Studios, Kurzbefehlen und Server fürs Handy. Windows 10 oder 11, 64 Bit.</p>
+    <div class="hud"><h3>Windows</h3><p>Das Hauptprogramm mit Atlas, Studios, Kurzbefehlen und der Handy-Seite für den Browser. Windows 10 oder 11, 64 Bit.</p>
       <p><a class="btn" data-download="Caerulon-Setup.exe" href="#testversion">⬇ Setup (.exe)</a></p>
       <p class="muted">Zeigt Windows „Der Computer wurde durch Windows geschützt“, auf <strong>Weitere Informationen</strong> und <strong>Trotzdem ausführen</strong> klicken. Das Programm ist noch nicht signiert.</p></div>
     <div class="hud"><h3>Android</h3><p>Die Handy-App: Studios starten und den PC fernsteuern. Verbindet sich mit dem PC-Programm im selben WLAN.</p>
@@ -366,11 +374,11 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <h1>Häufige Fragen</h1>
   <details><summary>Ist das ein ChatGPT-Ersatz?</summary><p>Nein. <span data-feld="produktname"></span> erweitert das Modell, das du schon nutzt, um das, was es nicht kann: deinen Rechner bedienen, deine Dateien kennen, deine Geräte verbinden.</p></details>
   <details><summary>Brauche ich eine Brille?</summary><p>Nein. Alles erscheint zuerst auf PC und Handy. Die Brille kommt ab Stufe 4 als Aufsatz.</p></details>
-  <details><summary>Wo liegen meine Daten?</summary><p>Wahlweise komplett auf deinem Rechner. Nur wenn du ein Online-Modell wählst, geht die jeweilige Anfrage an dessen Anbieter.</p></details>
-  <details><summary>Welche KI-Modelle gehen?</summary><p>Gängige Online-Modelle mit eigenem Schlüssel sowie lokale Modelle. Die genaue Liste veröffentlichen wir mit der Testversion.</p></details>
+  <details><summary>Wo liegen meine Daten?</summary><p>Auf deinem Rechner. Wählst du ein Online-Modell, geht die jeweilige Anfrage an dessen Anbieter. Zuhören am Handy (Weckwort, Untertitel, Mikrofon) läuft über die Spracherkennung deines Browsers, bei Chrome also über Google. Für Infokarten schickt der Insight-Agent nur den Begriff an Wikipedia.</p></details>
+  <details><summary>Welche KI-Modelle gehen?</summary><p>In der Testversion: Claude mit eigenem Schlüssel oder lokale Modelle über Ollama. Weitere sollen folgen.</p></details>
   <details><summary>Was kostet es?</summary><p>Es gibt eine Gratis-Stufe und eine Vollversion zum Einmalpreis. <a href="#preise">Vorläufige Preise ansehen</a>.</p></details>
   <details><summary>Sehen andere meinen Skin?</summary><p>Nur Personen mit AR-Brille, die das selbst erlauben. Ohne Brille sieht dich niemand anders.</p></details>
-  <details><summary>Hört der Insight-Agent immer mit?</summary><p>Nein. Nur wenn du ihn einschaltest – und du siehst jederzeit, ob er aktiv ist.</p></details>
+  <details><summary>Hört Atlas immer mit?</summary><p>Nein. Insight-Agent und Weckwort hören am Handy nur zu, wenn du sie einschaltest, und du siehst, ob sie aktiv sind. Am PC gibt es Sprachbefehle, die du abschalten kannst; dort bleibt der Ton auf dem Gerät.</p></details>
   <details><summary>Wann ist es fertig?</summary><p>Wir arbeiten in Stufen statt nach Datum. Den aktuellen Stand siehst du auf der <a href="#roadmap">Roadmap</a>.</p></details>
 </section>
 
