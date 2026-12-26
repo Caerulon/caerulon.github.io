@@ -23,7 +23,7 @@ const SITE = {
   dateiendung: "atlas",
   stufe: 1,
   version: "0.8.0",
-  download: "https://github.com/caerulon/caerulon.github.io/releases/latest/download/", // Release-Ordner; leer = Download-Bereich ausgeblendet
+  download: "", // Release-Ordner; leer = Download-Bereich ausgeblendet
   formular: { modus: "mail", testversion: "", kontakt: "", firmenanfrage: "" }, // modus: mail | link | einbetten
   team: [
     { name: "Clemens R. Bruderhofer", rolle: "CEO, Entwicklung", text: "Baut den Kern: Server, PC-Client und Studios.", link: "" }
@@ -145,7 +145,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <span class="badge">In Entwicklung – Stufe <span data-feld="stufe"></span> von 5</span>
       <h1>Deine eigene KI: mit Avatar, Skins und Studios.</h1>
       <p class="lead"><strong><span data-feld="produktname"></span></strong> ist dein persönlicher KI-Assistent für PC, Handy und bald die AR-Brille. Du gibst ihm einen eigenen Avatar, eine Stimme und Skins, und mit Studios richtet er auf einen Satz deine Apps, Dateien und Musik ein.</p>
-      <div class="row"><a class="btn" href="#testversion">⬇ Gratis herunterladen</a><a class="btn ghost" href="#firmen">Für Firmen</a><a class="btn ghost" href="demo.mp4" target="_blank" rel="noopener">▶ Demo-Video ansehen</a></div>
+      <div class="row"><a class="btn" href="#testversion">Testversion anfragen</a><a class="btn ghost" href="#firmen">Für Firmen</a><a class="btn ghost" href="demo.mp4" target="_blank" rel="noopener">▶ Demo-Video ansehen</a></div>
       <p class="slogan" data-feld="slogan"></p>
     </div>
     <div class="hud beispiel" aria-label="Beispiel">
@@ -211,7 +211,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div>
 
   <h2>Das Konzept in 90 Sekunden</h2>
-  <div class="hud" style="padding:10px"><video id="demo" src="demo.mp4" controls preload="metadata" playsinline style="width:100%;border-radius:10px;display:block;background:#000"></video><p style="margin:10px 6px 2px">Konzept-Animation: So soll <span data-feld="firmenname"></span> durch die AR-Brille aussehen. Keine Aufnahme fertiger Software. <a href="demo.mp4" download="Caerulon_Demo.mp4">Video herunterladen</a></p></div>
+  <div class="hud" style="padding:10px"><video id="demo" src="demo.mp4" controls preload="metadata" playsinline style="width:100%;border-radius:10px;display:block;background:#000"></video><p style="margin:10px 6px 2px">Konzept-Animation: So soll <span data-feld="firmenname"></span> durch die AR-Brille aussehen. Keine Aufnahme fertiger Software.</p></div>
 
   <h2>Vision: Lernen nach Interesse</h2>
   <div class="hud"><p>Zuerst die Pflichtkurse, danach Kurse nach eigenem Interesse – mit Wissen, das genau dann im Sichtfeld steht, wenn man es braucht. Daran arbeiten wir langfristig.</p></div>
@@ -326,8 +326,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <!-- TESTVERSION -->
 <section class="page" id="p-testversion">
   <span class="badge">Testversion</span>
-  <h1>Testversion herunterladen</h1>
-  <p class="lead">Frühe Testversion, Version <span data-feld="version"></span> (Stufe 1: PC-Kern). Kostenlos.</p>
+  <h1>Testversion anfragen</h1>
+  <p class="lead">Frühe Testversion, Version <span data-feld="version"></span> (Stufe 1: PC-Kern). Zurzeit nicht öffentlich, Zugang nur auf Anfrage.</p>
   <p class="note"><strong>Neu:</strong> Atlas sieht sich Bildschirm und Fotos an, hört auf seinen Namen und antwortet Wort für Wort. Für die KI brauchst du Ollama (läuft auf deinem PC) oder einen eigenen Schlüssel für Claude. Studios, Notizen und Listen gehen auch ohne KI.</p>
   <div class="grid" id="dl-box">
     <div class="hud"><h3>Windows</h3><p>Das Hauptprogramm mit Atlas, Studios, Kurzbefehlen und der Handy-Seite für den Browser. Windows 10 oder 11, 64 Bit.</p>
@@ -340,7 +340,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <p><a class="btn" data-download="Caerulon-Browser-Erweiterung.zip" href="#testversion">⬇ Erweiterung (.zip)</a></p>
       <p class="muted">Entpacken, dann <strong>chrome://extensions</strong> öffnen, Entwicklermodus an und „Entpackte Erweiterung laden“.</p></div>
   </div>
-  <p class="lead">Lieber benachrichtigt werden, wenn neue Versionen kommen? Trag dich ein.</p>
+  <p class="lead">Du willst testen? Trag dich ein, wir melden uns.</p>
   <form id="f-test" data-form="testversion">
     <label>Name<input name="Name" required autocomplete="name"></label>
     <label>E-Mail<input name="E-Mail" type="email" required autocomplete="email"></label>
@@ -352,7 +352,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="hud hidden" id="danke-testversion">
     <h3>Fast geschafft</h3>
     <p>Dein Mailprogramm sollte sich mit einer vorbereiteten Nachricht öffnen – bitte dort auf <strong>Senden</strong> drücken. Klappt das nicht, schreib an <strong data-feld="mail"></strong>.</p>
-    <p><strong>Was als Nächstes passiert:</strong> Wir bestätigen deine Eintragung und sagen dir Bescheid, wenn eine neue Version zum Download bereitsteht. Kein Newsletter, kein Spam.</p>
+    <p><strong>Was als Nächstes passiert:</strong> Wir bestätigen deine Eintragung und sagen dir Bescheid, sobald du testen kannst. Kein Newsletter, kein Spam.</p>
   </div>
 </section>
 
