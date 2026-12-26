@@ -1,0 +1,64 @@
+{
+  "format": "caerulon.atlas",
+  "version": 1,
+  "studio": {
+    "name": "Buchhaltung",
+    "phrases": [
+      "Buchhaltung",
+      "Belege"
+    ],
+    "icon": "🧾",
+    "apps": [],
+    "focus": {
+      "doNotDisturb": true,
+      "allowedApps": []
+    },
+    "platforms": [
+      "windows"
+    ],
+    "saveOnStop": true,
+    "links": [
+      {
+        "title": "FinanzOnline",
+        "url": "https://finanzonline.bmf.gv.at"
+      },
+      {
+        "title": "Unternehmensserviceportal",
+        "url": "https://www.usp.gv.at"
+      }
+    ],
+    "checklist": [
+      {
+        "text": "Neue Belege ablegen und benennen",
+        "done": false
+      },
+      {
+        "text": "Kontoauszug mit den Buchungen abgleichen",
+        "done": false
+      },
+      {
+        "text": "Offene Rechnungen prüfen",
+        "done": false
+      },
+      {
+        "text": "Mahnungen vorbereiten",
+        "done": false
+      },
+      {
+        "text": "Umsatzsteuervoranmeldung: Frist prüfen",
+        "done": false
+      },
+      {
+        "text": "Sicherung machen",
+        "done": false
+      }
+    ],
+    "welcome": "Öffne einmal dein Buchhaltungsprogramm und den Ordner mit den Belegen. Beim Beenden merkt sich das Studio alles.",
+    "timer": {
+      "workMinutes": 50,
+      "breakMinutes": 10,
+      "rounds": 3,
+      "notificationsInBreaks": true
+    }
+  }
+}
