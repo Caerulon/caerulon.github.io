@@ -1,0 +1,58 @@
+{
+  "format": "caerulon.atlas",
+  "version": 1,
+  "studio": {
+    "name": "Streaming",
+    "phrases": [
+      "Streaming",
+      "Stream vorbereiten"
+    ],
+    "icon": "🎬",
+    "apps": [],
+    "focus": {
+      "doNotDisturb": true,
+      "allowedApps": []
+    },
+    "platforms": [
+      "windows"
+    ],
+    "saveOnStop": true,
+    "links": [
+      {
+        "title": "Twitch Dashboard",
+        "url": "https://dashboard.twitch.tv"
+      },
+      {
+        "title": "YouTube Studio",
+        "url": "https://studio.youtube.com"
+      }
+    ],
+    "checklist": [
+      {
+        "text": "Titel und Kategorie eintragen",
+        "done": false
+      },
+      {
+        "text": "Mikrofon testen",
+        "done": false
+      },
+      {
+        "text": "Kamera und Licht prüfen",
+        "done": false
+      },
+      {
+        "text": "Private Fenster und Tabs schließen",
+        "done": false
+      },
+      {
+        "text": "Testaufnahme ansehen",
+        "done": false
+      },
+      {
+        "text": "Live gehen",
+        "done": false
+      }
+    ],
+    "welcome": "Öffne einmal OBS, dein Spiel und den Chat. Beim Beenden merkt sich das Studio, wo alles liegt."
+  }
+}

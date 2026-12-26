@@ -1,0 +1,64 @@
+{
+  "format": "caerulon.atlas",
+  "version": 1,
+  "studio": {
+    "name": "CAD",
+    "phrases": [
+      "CAD",
+      "Konstruieren"
+    ],
+    "icon": "📐",
+    "apps": [],
+    "focus": {
+      "doNotDisturb": true,
+      "allowedApps": []
+    },
+    "platforms": [
+      "windows"
+    ],
+    "saveOnStop": true,
+    "links": [
+      {
+        "title": "Normteile bei TraceParts",
+        "url": "https://www.traceparts.com/de"
+      }
+    ],
+    "checklist": [
+      {
+        "text": "Anforderungen und Maße lesen",
+        "done": false
+      },
+      {
+        "text": "Neue Version der Datei anlegen",
+        "done": false
+      },
+      {
+        "text": "Skizze voll bestimmen",
+        "done": false
+      },
+      {
+        "text": "Kollisionen in der Baugruppe prüfen",
+        "done": false
+      },
+      {
+        "text": "Toleranzen und Passungen eintragen",
+        "done": false
+      },
+      {
+        "text": "Stückliste prüfen",
+        "done": false
+      },
+      {
+        "text": "Als STEP und PDF ausgeben",
+        "done": false
+      }
+    ],
+    "welcome": "Öffne einmal dein CAD-Programm und dein Projekt. Beim Beenden merkt sich das Studio Fenster und Dateien.",
+    "timer": {
+      "workMinutes": 50,
+      "breakMinutes": 10,
+      "rounds": 4,
+      "notificationsInBreaks": true
+    }
+  }
+}

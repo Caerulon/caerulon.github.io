@@ -1,0 +1,60 @@
+{
+  "format": "caerulon.atlas",
+  "version": 1,
+  "studio": {
+    "name": "Maturavorbereitung",
+    "phrases": [
+      "Matura",
+      "Maturavorbereitung"
+    ],
+    "icon": "🎓",
+    "apps": [],
+    "focus": {
+      "doNotDisturb": true,
+      "allowedApps": []
+    },
+    "platforms": [
+      "windows"
+    ],
+    "saveOnStop": true,
+    "links": [
+      {
+        "title": "Zentralmatura",
+        "url": "https://www.matura.gv.at"
+      },
+      {
+        "title": "GeoGebra",
+        "url": "https://www.geogebra.org/calculator"
+      }
+    ],
+    "checklist": [
+      {
+        "text": "Thema für heute aufschreiben",
+        "done": false
+      },
+      {
+        "text": "Zusammenfassung lesen",
+        "done": false
+      },
+      {
+        "text": "Eine alte Aufgabe auf Zeit lösen",
+        "done": false
+      },
+      {
+        "text": "Mit der Lösung vergleichen und Fehler notieren",
+        "done": false
+      },
+      {
+        "text": "Thema für morgen festlegen",
+        "done": false
+      }
+    ],
+    "welcome": "Öffne einmal deine Unterlagen und stell die Fenster so hin, wie du lernst. Beim Beenden merkt sich das Studio alles.",
+    "timer": {
+      "workMinutes": 45,
+      "breakMinutes": 10,
+      "rounds": 4,
+      "notificationsInBreaks": true
+    }
+  }
+}
