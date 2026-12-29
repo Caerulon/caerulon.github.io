@@ -61,7 +61,7 @@ section.page{display:none;padding:56px 0 80px}section.page.on{display:block;anim
 h1{color:#fff;font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.15;margin:.3em 0 .25em;padding-bottom:.15em;letter-spacing:-.02em}
 h2{color:var(--hell);font-size:clamp(1.5rem,3.2vw,2.1rem);margin:2.2em 0 .6em;letter-spacing:-.01em}
 h3{margin:.2em 0 .4em;font-size:1.1rem}
-.lead{font-size:1.15rem;color:var(--muted);max-width:680px}
+.lead strong{color:var(--text)}.lead{font-size:1.15rem;color:var(--muted);max-width:680px}
 .muted{color:var(--muted)}
 .row{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
 .badge{background:color-mix(in srgb,var(--akzent) 18%,transparent);color:var(--hell)!important;display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:5px 12px}
@@ -144,7 +144,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div>
       <span class="badge">In Entwicklung – Stufe <span data-feld="stufe"></span> von 5</span>
       <h1>Deine eigene KI: mit Avatar, Skins und Studios.</h1>
-      <p class="lead"><strong><span data-feld="produktname"></span></strong> ist dein persönlicher KI-Assistent für PC, Handy und bald die AR-Brille. Du gibst ihm einen eigenen Avatar, eine Stimme und Skins, und mit Studios richtet er auf einen Satz deine Apps, Dateien und Musik ein.</p>
+      <p class="lead"><strong><span data-feld="produktname"></span></strong> ist dein persönlicher KI-Assistent mit <strong>hilfreichen Funktionen für AR und PC</strong>. Du gibst ihm einen eigenen Avatar, eine Stimme und Skins, und mit Studios richtet er auf einen Satz deine Apps, Dateien und Musik ein. Los geht es auf PC und Handy, die AR-Brille folgt.</p>
       <div class="row"><a class="btn" href="#testversion">Testversion anfragen</a><a class="btn ghost" href="#firmen">Für Firmen</a><a class="btn ghost" href="demo.mp4" target="_blank" rel="noopener">▶ Demo-Video ansehen</a></div>
       <p class="slogan" data-feld="slogan"></p>
     </div>
@@ -512,7 +512,7 @@ function anwenden(){
   document.querySelectorAll("[data-feld]").forEach(el => { const v = SITE[el.dataset.feld] ?? ""; el.textContent = v || el.dataset.ph || ""; el.classList.toggle("ph", !v && !!el.dataset.ph); });
   document.querySelectorAll("[data-wenn]").forEach(el => el.hidden = !SITE[el.dataset.wenn]);
   document.documentElement.style.setProperty("--akzent", SITE.akzentfarbe);
-  document.querySelector('meta[name="description"]').content = `${SITE.produktname} von ${SITE.firmenname}: Deine eigene KI mit Avatar, Skins, Studios und Wissen im Sichtfeld – für PC, Handy und AR-Brille. ${SITE.slogan}`;
+  document.querySelector('meta[name="description"]').content = `${SITE.produktname} von ${SITE.firmenname}: Dein persönlicher KI-Assistent mit hilfreichen Funktionen für AR und PC. ${SITE.slogan}`;
   document.getElementById("jahr").textContent = new Date().getFullYear();
   document.getElementById("stufen").innerHTML = STUFEN.map(([n,i,g],k)=>{
     const s=k+1, cls = s<SITE.stufe?"done":s===SITE.stufe?"now":"";
