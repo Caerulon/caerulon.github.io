@@ -107,7 +107,6 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 summary{cursor:pointer;font-weight:600}details p{color:var(--muted);margin:.6em 0 0}
 .price{font-size:2rem;font-weight:700;margin:.2em 0}
 #p-start{position:relative;isolation:isolate}
-.szene::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:46%;left:62%;transform:translate(-50%,-50%);width:min(380px,70%);aspect-ratio:360/510;background:url(bilder/flamme.webp) no-repeat center/contain;opacity:.16;filter:drop-shadow(0 0 40px var(--akzent))}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}.hero h1{font-size:clamp(2rem,4.4vw,3rem);text-wrap:balance}
 .hero .row{margin:22px 0 14px}
 .slogan{margin:0;color:var(--muted);font-style:italic}
@@ -134,27 +133,33 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 #edit.on{display:grid}
 .ph{background:rgba(255,200,0,.12);border:1px dashed rgba(255,200,0,.5);padding:0 4px;border-radius:4px}
 [hidden]{display:none!important}
-.szene{position:relative;isolation:isolate;margin:0;padding:26px 0 0}
-.szene .fenster{display:block;width:88%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.5)}
-.szene .figur{position:absolute;right:0;bottom:34px;height:98%;width:auto;filter:drop-shadow(0 12px 26px rgba(0,0,0,.6))}
-.szene figcaption{color:var(--muted);font-size:.8rem;margin-top:12px}
 .karte{background:color-mix(in srgb,var(--bg2) 97%,transparent);border:1px solid color-mix(in srgb,var(--akzent) 65%,transparent);border-radius:12px;padding:10px 14px;box-shadow:0 0 26px color-mix(in srgb,var(--akzent) 30%,transparent);display:grid;gap:1px}
 .karte small,.stufe small{color:var(--hell);font-weight:600;font-size:.76rem}
 .karte b{font-size:1.05rem}.karte span{color:var(--muted);font-size:.86rem}
-.szene .karte{position:absolute}.szene .k1{left:-14px;bottom:88px}.szene .k2{left:30%;top:0}
 .zeile{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:88px}
 .zeile h2{margin-top:0}.zeile .muted{max-width:34em}.zeile.um>:first-child{order:2}
 .reden{display:grid;gap:12px;justify-items:start}.reden .sagt{margin:0;color:var(--text);font-size:1.05rem}.reden .karte{margin:0 0 10px 28px;min-width:min(300px,86%)}
 .karte.warn{border-color:#e8a54b;box-shadow:0 0 26px rgba(232,165,75,.22)}.karte.warn small{color:#f0be78}
 .reiche{display:grid;grid-template-columns:1fr 1fr;gap:12px}.reiche img{width:100%;height:auto;display:block}
+.geraete{position:relative;margin:0;padding:0 0 8px}.geraete img{display:block;height:auto;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.geraete .schirm{width:92%;border-radius:12px}.geraete .handy{position:absolute;right:0;top:20%;width:31%;border-radius:18px;border:4px solid #14253d}
+.geraete figcaption{color:var(--muted);font-size:.8rem;margin-top:64px;max-width:62%}
+.geraete.breit{margin:34px 0 30px}.geraete.breit .handy{width:25%;top:8%}.geraete.breit figcaption{margin-top:14px}
+.handys{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;max-width:480px;justify-self:center}.handys img{width:100%;height:auto;display:block;border-radius:20px;border:4px solid #14253d;box-shadow:0 18px 44px rgba(0,0,0,.45)}.handys img+img{margin-top:34px}
+.schritte{list-style:none;counter-reset:n;margin:0;padding:0;display:grid;gap:20px}.schritte li{counter-increment:n;position:relative;padding-left:50px;color:var(--muted)}.schritte li::before{content:counter(n);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--akzent) 25%,transparent);color:#fff;font-weight:600;font-size:.95rem}.schritte strong{color:var(--text)}
+.zeile.eng{margin-top:22px}.klein{font-size:.9rem}.stand{display:grid;grid-template-columns:1fr 1fr;gap:16px}.stand ul{margin:.4em 0 0;padding-left:1.1em;color:var(--muted)}.stand li{margin:.45em 0}
+.bereiche{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.aussehen{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-top:88px}
+.funktionen .hud:last-child:nth-child(odd){grid-column:1/-1}.funktionen .hud:last-child:nth-child(odd) ul{columns:2;column-gap:44px}.funktionen .hud:last-child:nth-child(odd) li{break-inside:avoid}
+@media(max-width:860px){.geraete{max-width:620px}.stand,.aussehen{grid-template-columns:1fr}.handys{justify-self:start}}
+@media(max-width:760px){.funktionen .hud:last-child:nth-child(odd) ul{columns:1}}
+@media(max-width:480px){.geraete .schirm{width:100%}.geraete .handy,.geraete.breit .handy{width:36%;top:auto;bottom:0}.geraete figcaption,.geraete.breit figcaption{margin-top:120px;max-width:58%}.geraete.breit figcaption{margin-top:130px}}
 .schluss{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:72px;padding:30px}.schluss h2{margin:0 0 .2em}
 .filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.filter input{flex:1 1 220px;max-width:320px;padding:9px 14px;font-size:.92rem}#treffer{margin:-6px 0 14px;font-size:.9rem}#treffer:empty{display:none}.filter button{font:inherit;font-size:.92rem;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:10px;padding:9px 15px;cursor:pointer}.filter button[aria-pressed=true]{background:var(--akzent);border-color:var(--akzent);color:#fff}
 #p-produkt .legende{margin-top:1.4em}
 .punkte{margin:.6em 0 0;padding-left:1.1em;columns:2;column-gap:36px}ol.time .punkte li{padding:0;margin:0 0 .4em;break-inside:avoid}ol.time .punkte li::before{display:none}
 #stufen{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}#stufen .hud{padding:18px}nav .btn[aria-current]{background:var(--akzent)}#p-firmen .steps{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}#p-firmen .angebote{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.stufe.now{border-color:var(--akzent)}.abstand{margin:26px 0 30px}
-@media(max-width:860px){.zeile{grid-template-columns:1fr;gap:22px;margin-top:64px}.zeile.um>:first-child{order:0}.punkte{columns:1}.szene{max-width:520px}.szene .k1{left:0}}
-@media(max-width:480px){.szene .karte{padding:7px 10px}.karte span{font-size:.8rem}.szene .k2{left:22%}.szene .k1{bottom:96px}}
-</style>
+@media(max-width:860px){.zeile{grid-template-columns:1fr;gap:22px;margin-top:64px}.zeile.um>:first-child{order:0}.punkte{columns:1}@media(max-width:480px){</style>
 </head>
 <body>
 <a href="#main" class="btn sprung">Zum Inhalt</a>
@@ -162,8 +167,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <a class="logo" href="#start" aria-label="Startseite"><img src="bilder/logo.webp" alt="" width="34" height="48"><span data-feld="firmenname">Caerulon</span></a>
   <button class="menu" type="button" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
   <nav id="nav">
-    <a href="#start">Start</a><a href="#produkt">Produkt</a><a href="#firmen">Für Firmen</a>
-    <a href="#roadmap">Roadmap</a><a href="#team">Team</a><a href="#kontakt">Kontakt</a>
+    <a href="#start">Start</a><a href="#produkt">Produkt</a><a href="#firmen">Für Betriebe</a>
+    <a href="#roadmap">Roadmap</a><a href="#investoren">Investoren</a><a href="#kontakt">Kontakt</a>
     <a class="btn" href="#testversion">Testversion</a>
   </nav>
 </div></header>
@@ -176,51 +181,51 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div>
       <span class="badge">In Entwicklung</span>
       <h1>Dein KI-Assistent mit hilfreichen Funktionen für AR und PC.</h1>
-      <p class="lead"><strong data-feld="produktname">Atlas</strong> richtet auf einen Satz deinen Arbeitsplatz ein, zeigt dir Wissen im richtigen Moment und sieht so aus, wie du willst. Los geht es auf PC und Handy, die AR-Brille folgt.</p>
-      <div class="row"><a class="btn" href="#testversion">Testversion anfragen</a><a class="btn ghost" href="#produkt">Alle Funktionen</a></div>
+      <p class="lead"><strong data-feld="produktname">Atlas</strong> nimmt dir Papierkram ab, richtet deinen Arbeitsplatz ein und zeigt Betrieben, was gerade ansteht. Los geht es auf PC und Handy, die AR-Brille folgt.</p>
+      <div class="row"><a class="btn" href="#testversion">Testversion anfragen</a><a class="btn ghost" href="#firmen">Für Betriebe</a></div>
       <p class="slogan" data-feld="slogan">Die KI, die deine Welt auf ihren Schultern trägt.</p>
     </div>
-    <figure class="szene">
-      <img class="fenster" src="bilder/pc-app.webp" width="630" height="586" alt="Die Caerulon-App am PC mit den Studios Coding, Lernen und Werkstatt">
-      <img class="figur" src="bilder/cael.webp" width="373" height="900" alt="Cael, eine Figur für Atlas mit blauem Visier">
-      <div class="karte k1"><small>Lernen läuft</small><b>25:00</b><span>Nicht stören ist an</span></div>
-      <div class="karte k2"><small>Nächster Termin</small><b>Referat, 10:15</b><span>Unterlagen sind offen</span></div>
-      <figcaption>App und Figur aus der Entwicklung, die Karten zeigen die Idee für die Brille.</figcaption>
+    <figure class="geraete">
+      <img class="schirm" src="bilder/betrieb-leitstand.webp" width="1400" height="878" alt="Leitstand am PC: offene Meldungen, laufende Aufträge und Störungen">
+      <img class="handy" src="bilder/papierkram.webp" width="560" height="938" alt="Papierkram am Handy: Rechnung mit Betrag und Fälligkeit">
+      <figcaption>Echte Bilder aus der App mit Beispieldaten. Beide Bereiche sind gebaut, aber noch nicht in der Testversion.</figcaption>
     </figure>
   </div>
   <dl class="fakten">
     <div><dt>Läuft auf</dt><dd>Windows-PC, Android, Browser. AR-Brille folgt.</dd></div>
-    <div><dt>Für</dt><dd>Schule, Studium und Büro</dd></div>
+    <div><dt>Für</dt><dd>Alltag, Schule und Betriebe</dd></div>
     <div><dt>Deine Daten</dt><dd>liegen auf deinem Rechner</dd></div>
     <div><dt>Testversion</dt><dd>kostenlos, Version <span data-feld="version">0.8.0</span></dd></div>
   </dl>
 
+  <h2>Ein Assistent, zwei Einsatzorte</h2>
+  <p class="legende"><span class="st ja">Testversion</span> schon zum Ausprobieren <span class="st arbeit">gebaut</span> programmiert, aber noch nicht in der Testversion und im Alltag noch nicht erprobt <span class="st plan">geplant</span> kommt später</p>
+  <div class="grid funktionen">
+    <div class="hud"><h3>Für dich</h3><ul>
+      <li><strong>Arbeitsplatz auf Zuruf</strong> <span class="st ja">Testversion</span><br>ein Satz öffnet Programme, Fenster, Dateien und Musik</li>
+      <li><strong>Antworten aus deinen Unterlagen</strong> <span class="st ja">Testversion</span><br>mit Quelle, damit du nachlesen kannst</li>
+      <li><strong>Rechnungen, Verträge und Abos</strong> <span class="st arbeit">gebaut</span><br>Betrag und Frist sind erkannt, die Erinnerung kommt rechtzeitig</li>
+      <li><strong>Posteingang für alles</strong> <span class="st arbeit">gebaut</span><br>E-Mails und Handy-Nachrichten in einer Liste</li>
+    </ul><div class="row"><a class="btn ghost" href="#produkt">Alle Funktionen</a></div></div>
+    <div class="hud"><h3>Für Betriebe</h3><ul>
+      <li><strong>Fragen an eigene Unterlagen</strong> <span class="st ja">Testversion</span><br>Handbücher, Normen und Protokolle, auf Wunsch ganz im Haus</li>
+      <li><strong>Vom Einsatz bis zur Rechnung</strong> <span class="st arbeit">gebaut</span><br>Zeit, Material und Unterschrift vor Ort, daraus wird die Rechnung</li>
+      <li><strong>Arbeitszeit und Schichten</strong> <span class="st arbeit">gebaut</span><br>stempeln am Handy, Liste für die Lohnverrechnung</li>
+      <li><strong>Leitstand</strong> <span class="st arbeit">gebaut</span><br>Aufträge, Störungen und was heute noch niemand hat</li>
+    </ul><div class="row"><a class="btn ghost" href="#firmen">Mehr für Betriebe</a></div></div>
+  </div>
+
   <h2>Atlas in 74 Sekunden</h2>
   <div class="hud" style="padding:10px"><video id="demo" poster="bilder/demo.webp" controls preload="none" playsinline style="width:100%;aspect-ratio:16/9;border-radius:10px;display:block;background:#000"><source src="demo-klein.mp4" type="video/mp4" media="(max-width:860px)"><source src="demo.mp4" type="video/mp4"><track kind="captions" src="demo.vtt" srclang="de" label="Deutsch"></video><p style="margin:10px 6px 2px">Mit echten Bildern aus der App. „Vorschau“ heißt: programmiert, aber noch nicht in der Testversion. Der PC-Bildschirm ist nachgestellt, die Bilder der AR-Brille sind eine Simulation.</p></div>
 
-  <h2>Das macht <span data-feld="produktname">Atlas</span> für dich</h2>
-  <p class="legende"><span class="st ja">Testversion</span> schon zum Ausprobieren <span class="st arbeit">gebaut</span> programmiert, aber noch nicht in der Testversion und im Alltag noch nicht erprobt <span class="st plan">geplant</span> kommt später</p>
-  <div class="grid funktionen">
-    <div class="hud"><h3>Am PC</h3><ul>
-      <li><strong>Studios</strong> <span class="st ja">Testversion</span><br>„Starte Lernen“ öffnet Apps, Fenster, Dateien und Musik an der richtigen Stelle</li>
-      <li><strong>Ansehen</strong> <span class="st ja">Testversion</span><br>Bildschirm oder Foto erkennen, übersetzen, vorlesen und ausrechnen lassen</li>
-      <li><strong>Eigene Unterlagen fragen</strong> <span class="st ja">Testversion</span><br>Antworten mit Quelle aus deinen Dateien</li>
-      <li><strong>Posteingang für alles</strong> <span class="st arbeit">gebaut</span><br>E-Mails und Handy-Nachrichten in einer Liste, gesendet wird nur, wenn du drückst</li>
-      <li><strong>Klick-Agent</strong> <span class="st arbeit">gebaut</span><br>erledigt Aufträge im Browser und fragt vor jedem Kauf</li>
-      <li><strong>Zeitreise</strong> <span class="st arbeit">gebaut</span><br>„Was hatte ich gestern um 15 Uhr offen?“</li>
-    </ul></div>
-    <div class="hud"><h3>Mit der AR-Brille</h3><ul>
-      <li><strong>Karten im Blickfeld</strong> <span class="st arbeit">gebaut</span><br>nächster Termin, nächster Schritt, Untertitel oder Checkliste direkt auf dem Glas</li>
-      <li><strong>PC-Bildschirm auf der Brille</strong> <span class="st arbeit">gebaut</span><br>deine Fenster schweben um dich, wie mehrere Monitore</li>
-      <li><strong>Zettel im Raum</strong> <span class="st arbeit">gebaut</span><br>Notizen bleiben dort, wo du sie hinhängst</li>
-      <li><strong>Große Tafel und Widgets</strong> <span class="st arbeit">gebaut</span><br>schreiben, planen und die Uhr an der echten Wand</li>
-      <li><strong>3D- und CAD-Teile</strong> <span class="st arbeit">gebaut</span><br>frei im Raum drehen, messen und zerlegen</li>
-      <li><strong>Dolmetscher</strong> <span class="st arbeit">gebaut</span><br>jemand redet, und du liest in deiner Sprache mit</li>
-    </ul></div>
-  </div>
-  <div class="row"><a class="btn ghost" href="#produkt">Alle Funktionen ansehen</a></div>
-
   <div class="zeile">
+    <div><h2>Papierkram, der nicht liegen bleibt</h2>
+      <p class="muted">Leg eine Rechnung oder einen Vertrag ab, und Atlas liest Betrag, Frist und Konto heraus. Er erinnert dich und macht einen QR-Code für deine Bank-App. Überweisen musst du immer selbst.</p>
+      <p class="muted">Der Kontoauszug zeigt dir, wofür dein Geld weggeht und welche Abos laufen. Gelesen wird er auf deinem PC, ohne Anmeldung bei der Bank. <span class="st arbeit">gebaut</span></p></div>
+    <div class="handys"><img loading="lazy" src="bilder/papierkram.webp" width="560" height="938" alt="Zwei offene Rechnungen mit Betrag, Frist und nächsten Schritten"><img loading="lazy" src="bilder/kontoauszug.webp" width="560" height="938" alt="Ausgaben aus dem Kontoauszug, nach Bereichen geordnet"></div>
+  </div>
+
+  <div class="zeile um">
     <div><h2>Ein Satz, und alles ist offen</h2>
       <p class="muted">Ein Studio merkt sich, womit du arbeitest: Programme, Fenster, Dateien, Musik. Du startest es mit einem Satz, einer Taste oder am Handy. <span class="st ja">Testversion</span></p></div>
     <div class="hud beispiel"><small>Beispiel</small>
@@ -229,9 +234,10 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <p>„Studio zu“ räumt alles wieder auf.</p></div>
   </div>
 
-  <div class="zeile um">
+  <div class="zeile">
     <div><h2>Wissen, ohne zu suchen</h2>
-      <p class="muted">Wenn du es einschaltest, hört Atlas mit und zeigt kurze Infos zu dem, worüber gerade geredet wird. <span class="st ja">Testversion</span><br>Der Faktencheck prüft Behauptungen und bleibt im Zweifel still. <span class="st arbeit">gebaut</span><br>Auch Termine, Einkäufe und Zusagen erkennt Atlas im Gespräch. Gespeichert wird erst, wenn du es willst. <span class="st arbeit">gebaut</span></p></div>
+      <p class="muted">Wenn du es einschaltest, hört Atlas mit und zeigt kurze Infos zu dem, worüber gerade geredet wird. <span class="st ja">Testversion</span></p>
+      <p class="muted">Der Faktencheck prüft Behauptungen und bleibt im Zweifel still. Auch Termine, Einkäufe und Zusagen erkennt Atlas. Gespeichert wird erst, wenn du es willst. <span class="st arbeit">gebaut</span></p></div>
     <div class="reden" aria-label="Beispiel für ein Gespräch">
       <p class="sagt">„Athene war doch die Tochter von Zeus?“</p>
       <div class="karte"><small>Wissen live</small><b>Athene</b><span>Göttin der Weisheit, Tochter des Zeus und der Metis.</span></div>
@@ -242,15 +248,26 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     </div>
   </div>
 
+  <div class="zeile um">
+    <div><h2>Im Betrieb: Was steht heute an?</h2>
+      <p class="muted">Eine Liste statt zehn Zettel: die Maschine, die steht, die Schicht, in der jemand fehlt, der Einsatz ohne Techniker, die Rechnung, die noch offen ist. <span class="st arbeit">gebaut</span></p>
+      <div class="row"><a class="btn ghost" href="#firmen">So hilft Atlas im Betrieb</a></div></div>
+    <div class="handys"><img loading="lazy" src="bilder/betrieb-aufgaben.webp" width="560" height="1120" alt="Liste „Wartet auf dich“ mit Störung, Schicht, Einsatz und offener Rechnung"><img loading="lazy" src="bilder/betrieb-einsatz.webp" width="560" height="1120" alt="Kundeneinsatz mit Adresse, Hinweis, Zeit und Material"></div>
+  </div>
+
   <div class="zeile">
-    <div><h2>Eine KI, die aussieht, wie du willst</h2>
-      <p class="muted">Gib Atlas eine Figur, eine Stimme und ein Wesen. Dazu Skins, Effekte mit Klang und ganze Welten, die rund um die Figur aufgehen. Du baust alles selbst oder nimmst etwas Fertiges. <span class="st arbeit">gebaut</span></p></div>
-    <div class="reiche">
-      <img loading="lazy" src="bilder/reich-frost.webp" width="900" height="500" alt="Figur Iska unter Nordlichtern">
-      <img loading="lazy" src="bilder/reich-blueten.webp" width="900" height="500" alt="Figur Runa zwischen Kirschblüten">
-      <img loading="lazy" src="bilder/reich-sterne.webp" width="900" height="500" alt="Figur Runa im Sternenhimmel">
-      <img loading="lazy" src="bilder/reich-daten.webp" width="900" height="500" alt="Figur Cael in einer Stadt aus Daten">
+    <div><h2>Später direkt im Blick</h2>
+      <p class="muted">Die AR-Brille zeigt, was du sonst am Handy nachschaust, und du hast beide Hände frei: der nächste Arbeitsschritt, der nächste Termin, Untertitel oder der PC-Bildschirm. <span class="st arbeit">gebaut</span></p>
+      <p class="muted">Bisher läuft das nur im Simulator. Auf einer echten Brille haben wir es noch nicht getestet.</p></div>
+    <div class="reden" aria-label="Beispiele für Karten auf der Brille">
+      <div class="karte"><small>Keilriemen wechseln</small><b>Schutzhaube abnehmen</b><span>Schritt 2 von 6</span></div>
+      <div class="karte"><small>Nächster Termin</small><b>Musterhotel, 15:00</b><span>Lieferanteneingang hinten</span></div>
     </div>
+  </div>
+
+  <div class="hud aussehen">
+    <div><h3>Auf Wunsch mit Gesicht</h3><p>Atlas kann auch eine Figur sein, mit eigener Stimme, eigenem Aussehen und einer eigenen Welt. Wer das nicht braucht, lässt es weg. <span class="st arbeit">gebaut</span></p></div>
+    <div class="reiche"><img loading="lazy" src="bilder/reich-frost.webp" width="900" height="500" alt="Figur Iska unter Nordlichtern"><img loading="lazy" src="bilder/reich-daten.webp" width="900" height="500" alt="Figur Cael in einer Stadt aus Daten"></div>
   </div>
 
   <div class="hud schluss">
@@ -263,35 +280,38 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <section class="page" id="p-produkt">
   <span class="badge">Produkt</span>
   <h1>Was <span data-feld="produktname">Atlas</span> kann und können soll</h1>
-  <p class="lead">Ein Assistent, der dich kennt, dir im richtigen Moment hilft und so aussieht, wie du willst.</p>
+  <p class="lead">Weniger suchen, weniger tippen, nichts vergessen: alle Funktionen auf einen Blick, mit ehrlichem Stand.</p>
   <p class="legende"><span class="st ja">Testversion</span> schon zum Ausprobieren <span class="st arbeit">gebaut</span> programmiert, aber noch nicht in der Testversion und im Alltag noch nicht erprobt <span class="st plan">geplant</span> kommt später</p>
   <div class="filter" role="group" aria-label="Funktionen filtern"><input type="search" id="suche" placeholder="Funktion suchen" aria-label="Funktion suchen" autocomplete="off"><button type="button" aria-pressed="true" data-filter="">Alle</button><button type="button" aria-pressed="false" data-filter="ja">Testversion</button><button type="button" aria-pressed="false" data-filter="arbeit">Gebaut</button><button type="button" aria-pressed="false" data-filter="plan">Geplant</button></div>
   <p class="muted" id="treffer" role="status"></p>
   <div class="grid funktionen">
+    <div class="hud"><h3>Papierkram und Geld</h3><ul>
+      <li><strong>Rechnungen und Briefe lesen</strong> <span class="st arbeit">gebaut</span><br>Absender, Betrag und Frist sind erkannt. Atlas erinnert dich und macht einen QR-Code für die Bank-App</li>
+      <li><strong>Verträge im Blick</strong> <span class="st arbeit">gebaut</span><br>Laufzeit und letzter Kündigungstag, mit Erinnerung zwei Wochen vorher</li>
+      <li><strong>Antworten schreiben</strong> <span class="st arbeit">gebaut</span><br>kündigen, widersprechen oder um Aufschub bitten, du liest und schickst selbst</li>
+      <li><strong>Kontoauszug verstehen</strong> <span class="st arbeit">gebaut</span><br>zeigt Ausgaben, Abos und Preiserhöhungen, ohne Anmeldung bei der Bank</li>
+      <li><strong>Ablaufdaten</strong> <span class="st arbeit">gebaut</span><br>erinnert an Pass, Führerschein, Karten und das Pickerl am Auto</li>
+      <li><strong>Scannen und PDFs</strong> <span class="st arbeit">gebaut</span><br>fotografieren, zusammenfügen und wiederfinden</li>
+    </ul></div>
     <div class="hud"><h3>Assistent</h3><ul>
       <li><strong>Mit Atlas reden</strong> <span class="st ja">Testversion</span><br>ein Gespräch für alle Geräte, Name und Art bestimmst du</li>
       <li><strong>Weckwort</strong> <span class="st ja">Testversion</span><br>„Atlas, starte Lernen“, ohne etwas anzutippen</li>
       <li><strong>Ansehen</strong> <span class="st ja">Testversion</span><br>Bildschirm oder Foto erkennen, übersetzen, vorlesen und ausrechnen lassen</li>
-      <li><strong>Normal reden</strong> <span class="st arbeit">gebaut</span><br>versteht Bitten auch in deinen eigenen Worten und fragt im Zweifel „Meinst du …?“</li>
-      <li><strong>Gedächtnis</strong> <span class="st arbeit">gebaut</span><br>merkt sich Hobbys und Vorlieben, die du erzählst. Ansehen, löschen und abschalten geht jederzeit</li>
+      <li><strong>Normal reden</strong> <span class="st arbeit">gebaut</span><br>versteht Bitten auch in deinen eigenen Worten, vieles sogar ohne KI-Modell</li>
+      <li><strong>Gedächtnis</strong> <span class="st arbeit">gebaut</span><br>merkt sich Vorlieben, die du erzählst. Ansehen, löschen und abschalten geht jederzeit</li>
       <li><strong>Gedanken abladen</strong> <span class="st arbeit">gebaut</span><br>alles heraussprechen, daraus werden Einkauf, Aufgaben und Erinnerungen</li>
-      <li><strong>Antworten ohne KI</strong> <span class="st arbeit">gebaut</span><br>viele Alltagsfragen gehen auch, wenn kein KI-Modell eingerichtet ist</li>
       <li><strong>Posteingang für alles</strong> <span class="st arbeit">gebaut</span><br>E-Mails und Handy-Nachrichten in einer Liste, mit Vorschlägen für Antworten</li>
       <li><strong>Diktieren und Text verbessern</strong> <span class="st arbeit">gebaut</span><br>am Handy sprechen, am PC steht der Text. Markiertes wird kürzer, freundlicher oder fehlerfrei</li>
-      <li><strong>Formulare ausfüllen</strong> <span class="st arbeit">gebaut</span><br>trägt im Browser Name, Adresse und mehr ein. Passwörter und Zahlungsdaten bleiben leer, abschicken musst du selbst</li>
-      <li><strong>Klick-Agent</strong> <span class="st arbeit">gebaut</span><br>sucht und klickt für dich. Kommt ein Captcha, sagt er Bescheid, du löst es, und er macht weiter</li>
-      <li><strong>Nur deine Stimme</strong> <span class="st arbeit">gebaut</span><br>das Weckwort hört nur auf dich</li>
+      <li><strong>Klick-Agent und Formulare</strong> <span class="st arbeit">gebaut</span><br>erledigt Aufträge im Browser und fragt vor jedem Kauf. Abschicken musst du selbst</li>
     </ul></div>
     <div class="hud"><h3>Wissen</h3><ul>
       <li><strong>Insight-Agent</strong> <span class="st ja">Testversion</span><br>hört zu, wenn du ihn einschaltest, und zeigt kurze Infos zum Gesagten</li>
       <li><strong>Eigene Unterlagen fragen</strong> <span class="st ja">Testversion</span><br>Antworten mit Quelle aus deinen Dateien</li>
       <li><strong>Live-Untertitel</strong> <span class="st ja">Testversion</span><br>Gesprochenes am Handy mitlesen</li>
       <li><strong>Faktencheck</strong> <span class="st arbeit">gebaut</span><br>prüft Behauptungen mit Wikipedia und bleibt im Zweifel still</li>
-      <li><strong>Hilfe im Gespräch</strong> <span class="st arbeit">gebaut</span><br>rechnet Geld und Einheiten um und erkennt Termine, Einkäufe und Zusagen. Gespeichert wird erst, wenn du es sagst oder antippst</li>
-      <li><strong>Merkzettel fürs Gespräch</strong> <span class="st arbeit">gebaut</span><br>hakt ab, was zur Sprache kam, und zeigt am Ende, was noch fehlt</li>
+      <li><strong>Hilfe im Gespräch</strong> <span class="st arbeit">gebaut</span><br>erkennt Termine, Einkäufe und Zusagen und zeigt, was du noch ansprechen wolltest</li>
       <li><strong>Dolmetscher</strong> <span class="st arbeit">gebaut</span><br>zwei Leute reden, jeder liest in seiner Sprache, 21 Sprachen</li>
-      <li><strong>Wissensspeicher</strong> <span class="st arbeit">gebaut</span><br>Webseiten und Notizen behalten und später danach fragen</li>
-      <li><strong>Wächter</strong> <span class="st arbeit">gebaut</span><br>„Sag mir Bescheid, wenn …“</li>
+      <li><strong>Merken und Bescheid geben</strong> <span class="st arbeit">gebaut</span><br>Webseiten und Notizen behalten, und „Sag mir Bescheid, wenn …“</li>
       <li><strong>Personen</strong> <span class="st arbeit">gebaut</span><br>zeigt vor einem Treffen, worüber ihr zuletzt geredet habt, ohne Gesichtserkennung</li>
     </ul></div>
     <div class="hud"><h3>Ordnung und Alltag</h3><ul>
@@ -299,62 +319,57 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <li><strong>Kurzbefehle</strong> <span class="st ja">Testversion</span><br>Taste, Satz oder Symbol, alles frei belegbar</li>
       <li><strong>Fokusmodus</strong> <span class="st ja">Testversion</span><br>lässt nur bestimmte Nachrichten durch, beim Lernen zum Beispiel nur Teams</li>
       <li><strong>Notizen und Checklisten</strong> <span class="st ja">Testversion</span><br>schreiben, diktieren und überall abhaken</li>
-      <li><strong>PC per Satz</strong> <span class="st arbeit">gebaut</span><br>„Word links, Chrome rechts“ oder „Mach Discord leiser“, auch vom Handy aus</li>
       <li><strong>Kalender und Erinnerungen</strong> <span class="st arbeit">gebaut</span><br>„Wie wird mein Tag?“ Erinnert nach Zeit, nach Ort oder vor einem Termin</li>
-      <li><strong>Zeitreise</strong> <span class="st arbeit">gebaut</span><br>ein Regler durch deinen Tag. Bilder vom Bildschirm nur, wenn du sie einschaltest, verschlüsselt und nur am PC</li>
-      <li><strong>Dateien aufräumen</strong> <span class="st arbeit">gebaut</span><br>schlägt für Downloads und Desktop Ordner und bessere Namen vor und verschiebt erst nach deinem Ja</li>
+      <li><strong>PC per Satz</strong> <span class="st arbeit">gebaut</span><br>„Word links, Chrome rechts“, auch vom Handy aus</li>
+      <li><strong>Zeitreise</strong> <span class="st arbeit">gebaut</span><br>„Was hatte ich gestern um 15 Uhr offen?“ Bilder nur, wenn du sie einschaltest</li>
+      <li><strong>Dateien aufräumen</strong> <span class="st arbeit">gebaut</span><br>schlägt Ordner und bessere Namen vor und verschiebt erst nach deinem Ja</li>
       <li><strong>Abläufe</strong> <span class="st arbeit">gebaut</span><br>„Wenn ich Feierabend sage, dann …“, auch nach Uhrzeit oder Ort</li>
-      <li><strong>Papierkram und Geld</strong> <span class="st arbeit">gebaut</span><br>scannen, PDFs umbauen, Briefe schreiben, Ausgaben und Abos im Blick</li>
       <li><strong>Unterwegs</strong> <span class="st arbeit">gebaut</span><br>Reiseplan, Züge, Packliste und wichtige Sätze in fünf Sprachen</li>
-      <li><strong>Aktienkurse</strong> <span class="st arbeit">gebaut</span><br>Schlusskurse deiner Aktien. Atlas rät zu nichts und kauft nichts</li>
     </ul></div>
+    <div class="hud"><h3>Im Betrieb</h3><ul>
+      <li><strong>Leitstand und Aufgaben</strong> <span class="st arbeit">gebaut</span><br>was läuft, was steht und was noch niemand übernommen hat</li>
+      <li><strong>Kundeneinsätze</strong> <span class="st arbeit">gebaut</span><br>planen, Zeit und Material erfassen, unterschreiben lassen, Bericht als PDF</li>
+      <li><strong>Angebote und Rechnungen</strong> <span class="st arbeit">gebaut</span><br>aus dem fertigen Einsatz, mit Erinnerung an offene Beträge</li>
+      <li><strong>Arbeitszeit und Schichten</strong> <span class="st arbeit">gebaut</span><br>kommen, Pause und gehen am Handy, dazu der Schichtplan</li>
+      <li><strong>Arbeitspläne und Checklisten</strong> <span class="st arbeit">gebaut</span><br>Schritt für Schritt geführt, mit Protokoll</li>
+      <li><strong>Besprechungshilfe</strong> <span class="st arbeit">gebaut</span><br>Mitschrift, Zusammenfassung und Aufgaben, wenn alle einverstanden sind</li>
+    </ul><p><a href="#firmen">Alles für Betriebe</a></p></div>
     <div class="hud"><h3>Geräte und Zuhause</h3><ul>
       <li><strong>PC und Handy verbunden</strong> <span class="st ja">Testversion</span><br>Studios, Listen und Atlas sind überall gleich</li>
       <li><strong>Smart Home mit Studios</strong> <span class="st ja">Testversion</span><br>Home Assistant schaltet mit, wenn ein Studio startet</li>
-      <li><strong>Zuhause per Satz</strong> <span class="st arbeit">gebaut</span><br>Licht, Heizung und Rollos. Auf Wunsch geht alles aus, wenn niemand mehr da ist</li>
-      <li><strong>Dateien und Zwischenablage</strong> <span class="st arbeit">gebaut</span><br>hier kopieren, dort einfügen, ohne Kabel und ohne Cloud</li>
-      <li><strong>Weitergeben</strong> <span class="st arbeit">gebaut</span><br>„Mach am Handy weiter“, und es ist dort offen</li>
-      <li><strong>Live-Ausschnitt</strong> <span class="st arbeit">gebaut</span><br>ein Teil vom PC-Bildschirm läuft auf Handy und Brille mit, zum Beispiel ein Ladebalken</li>
-      <li><strong>Fernbedienung</strong> <span class="st arbeit">gebaut</span><br>Maus, Tastatur, Lautstärke und Folien vom Handy aus</li>
-      <li><strong>Uhr und Ring</strong> <span class="st arbeit">gebaut</span><br>ein Druck löst aus, was du eingestellt hast. Auf Wunsch siehst du Schlaf, Schritte und Puls, nur als Zahlen</li>
+      <li><strong>Zuhause per Satz</strong> <span class="st arbeit">gebaut</span><br>Licht, Heizung und Rollos</li>
+      <li><strong>Weitergeben</strong> <span class="st arbeit">gebaut</span><br>Dateien, Zwischenablage und „Mach am Handy weiter“, ohne Kabel und ohne Cloud</li>
+      <li><strong>Fernbedienung</strong> <span class="st arbeit">gebaut</span><br>Maus, Lautstärke und Folien vom Handy aus, auf Wunsch läuft ein Ausschnitt vom PC mit</li>
+      <li><strong>Uhr und Ring</strong> <span class="st arbeit">gebaut</span><br>ein Druck löst aus, was du eingestellt hast. Dazu Schlaf, Schritte und Puls, nur als Zahlen</li>
       <li><strong>Eigene App für die Smartwatch</strong> <span class="st plan">geplant</span><br>Atlas direkt am Handgelenk</li>
     </ul></div>
     <div class="hud"><h3>AR-Brille und Raum</h3><ul>
-      <li><strong>Atlas im Blickfeld</strong> <span class="st arbeit">gebaut</span><br>Antworten, Checklisten, Untertitel und Karten auf dem Glas</li>
-      <li><strong>Brillen von Meta</strong> <span class="st arbeit">gebaut</span><br>Ray-Ban Display zeigt Karten und Antworten, Modelle ohne Display lesen vor. Bisher nur mit einer nachgebauten Brille getestet</li>
+      <li><strong>Atlas im Blickfeld</strong> <span class="st arbeit">gebaut</span><br>Antworten, Arbeitsschritte, Untertitel und Karten auf dem Glas</li>
+      <li><strong>Brillen von Meta</strong> <span class="st arbeit">gebaut</span><br>Ray-Ban Display zeigt Karten, Modelle ohne Display lesen vor. Bisher nur mit einer nachgebauten Brille getestet</li>
       <li><strong>PC-Bildschirm auf der Brille</strong> <span class="st arbeit">gebaut</span><br>deine Fenster schweben um dich, wie mehrere Monitore</li>
-      <li><strong>Zettel im Raum</strong> <span class="st arbeit">gebaut</span><br>Notizen bleiben dort hängen, wo du sie hingibst</li>
-      <li><strong>Große Tafel</strong> <span class="st arbeit">gebaut</span><br>acht Seiten, auf denen alle gemeinsam schreiben, auch am PC und Handy</li>
-      <li><strong>Widgets an der Wand</strong> <span class="st arbeit">gebaut</span><br>Uhr, Wetter, Kalender und Fotos an der echten Wand oder auf einem alten Tablet</li>
-      <li><strong>Maßband und Timer</strong> <span class="st arbeit">gebaut</span><br>mit zwei Punkten messen, und der Timer bleibt beim Herd stehen</li>
+      <li><strong>Zettel, Timer und Maßband</strong> <span class="st arbeit">gebaut</span><br>bleiben dort, wo du sie im Raum hinhängst</li>
+      <li><strong>Große Tafel und Widgets</strong> <span class="st arbeit">gebaut</span><br>gemeinsam schreiben, dazu Uhr, Wetter und Kalender an der echten Wand</li>
       <li><strong>3D- und CAD-Objekte</strong> <span class="st arbeit">gebaut</span><br>schweben frei im Raum, zum Drehen, Messen und Zerlegen</li>
       <li><strong>Maps</strong> <span class="st arbeit">gebaut</span><br>Namen schweben über den Teilen einer Anlage, auch durch Wände</li>
       <li><strong>Gemeinsame Sitzung</strong> <span class="st arbeit">gebaut</span><br>bis zu acht Leute sehen dieselben Notizen, Bilder und 3D-Teile</li>
     </ul></div>
-    <div class="hud"><h3>Dein Look</h3><ul>
-      <li><strong>Avatar</strong> <span class="st arbeit">gebaut</span><br>aus dem Baukasten oder als eigene VRM-Datei, mit eigener Stimme und eigenem Wesen</li>
-      <li><strong>Skins und Effekte</strong> <span class="st arbeit">gebaut</span><br>Rüstung, Flügel, Angriffe, Schutzschild oder eine eigene Welt, mit Klang. Die KI macht sie auch aus einem Bild</li>
-      <li><strong>Effekte aus deinen Händen</strong> <span class="st arbeit">gebaut</span><br>du machst den Effekt selbst, vor der Webcam oder mit der Quest 3</li>
-      <li><strong>Animationen</strong> <span class="st arbeit">gebaut</span><br>mach ein Zeichen, und dein Effekt spielt ab</li>
-      <li><strong>Skins in echt</strong> <span class="st arbeit">gebaut</span><br>andere sehen deinen Skin durch ihre Brille an dir, wenn du es erlaubst</li>
-      <li><strong>Figur mit Entwicklung</strong> <span class="st arbeit">gebaut</span><br>geschaffte Ziele bringen Punkte, mit jedem Level kommen neue Tänze oder Skins dazu</li>
-      <li><strong>Herzen und Sterne</strong> <span class="st arbeit">gebaut</span><br>Dinge gemeinsam bewerten, für Menschen gibt es nur Herzen</li>
-    </ul></div>
-    <div class="hud"><h3>Selbst bauen und teilen</h3><ul>
-      <li><strong>Teilen als Datei</strong> <span class="st ja">Testversion</span><br>ein Studio weitergeben, der andere sieht zuerst eine Vorschau</li>
-      <li><strong>Eigene Mini-Apps</strong> <span class="st arbeit">gebaut</span><br>ein Satz genügt, und Atlas baut eine kleine App mit Zahlen, Rechnungen und Knöpfen</li>
-      <li><strong>Galerie</strong> <span class="st arbeit">gebaut</span><br>fertige Skins, Studios und Mini-Apps übernehmen und eigene per Link herzeigen</li>
-      <li><strong>Spiele</strong> <span class="st arbeit">gebaut</span><br>Schach, Quizduell, Schnitzeljagd und mehr, mit Freunden</li>
-    </ul></div>
     <div class="hud"><h3>Lernen und Schutz</h3><ul>
       <li><strong>Lernmodus</strong> <span class="st ja">Testversion</span><br>Karteikarten und Übungsfragen aus PDF, Word und PowerPoint</li>
       <li><strong>Lernplan</strong> <span class="st arbeit">gebaut</span><br>was heute dran ist, dazu Probeprüfungen und Erklärungen</li>
-      <li><strong>Gedächtnispalast</strong> <span class="st arbeit">gebaut</span><br>Lernstoff an Plätze im Raum legen und der Reihe nach abgehen</li>
       <li><strong>Schulerweiterung</strong> <span class="st arbeit">gebaut</span><br>erst Pflichtkurse, dann Kurse nach Interesse</li>
       <li><strong>Was weiß Atlas?</strong> <span class="st arbeit">gebaut</span><br>alles Gespeicherte ansehen und einzeln löschen</li>
       <li><strong>Privat- und Gastmodus</strong> <span class="st arbeit">gebaut</span><br>andere können Atlas benutzen, ohne deine Daten zu sehen</li>
+      <li><strong>Nur deine Stimme</strong> <span class="st arbeit">gebaut</span><br>das Weckwort hört nur auf dich</li>
       <li><strong>Leichter lesbar</strong> <span class="st arbeit">gebaut</span><br>große Schrift, starke Kontraste, einfache Sprache und Vorlesen</li>
       <li><strong>Sicherung und Rückgängig</strong> <span class="st arbeit">gebaut</span><br>alles sichern, umziehen und Fehler zurücknehmen</li>
+    </ul></div>
+    <div class="hud"><h3>Teilen und Aussehen</h3><ul>
+      <li><strong>Teilen als Datei</strong> <span class="st ja">Testversion</span><br>ein Studio weitergeben, der andere sieht zuerst eine Vorschau</li>
+      <li><strong>Eigene Mini-Apps</strong> <span class="st arbeit">gebaut</span><br>ein Satz genügt, und Atlas baut eine kleine App mit Zahlen, Rechnungen und Knöpfen</li>
+      <li><strong>Galerie</strong> <span class="st arbeit">gebaut</span><br>fertige Studios, Mini-Apps und Skins übernehmen und eigene per Link herzeigen</li>
+      <li><strong>Figur</strong> <span class="st arbeit">gebaut</span><br>aus dem Baukasten oder als eigene VRM-Datei, mit eigener Stimme</li>
+      <li><strong>Skins und Effekte</strong> <span class="st arbeit">gebaut</span><br>Aussehen, Animationen und eigene Welten, auch aus einem Bild</li>
+      <li><strong>Spiele</strong> <span class="st arbeit">gebaut</span><br>Schach, Quizduell und mehr, mit Freunden</li>
     </ul></div>
   </div>
   <p class="note">Auf einer echten AR-Brille ist noch nichts davon gelaufen. Wie es weitergeht, steht in der <a href="#roadmap">Roadmap</a>.</p>
@@ -363,7 +378,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <ul class="not muted">
     <li><strong>Kein ChatGPT-Ersatz:</strong> Es erweitert das KI-Modell, das du schon nutzt.</li>
     <li><strong>Kein CAD-Programm:</strong> Es zeigt und ordnet deine Teile, konstruieren musst du woanders.</li>
-    <li><strong>Kein soziales Netzwerk:</strong> Teilen geht über Dateien und Links, nicht über einen Feed.</li>
+    <li><strong>Kein Selbstläufer:</strong> Atlas überweist, kauft, sendet und löscht nichts, ohne dass du zustimmst.</li>
   </ul>
 
   <h2>Alles ist eine Datei</h2>
@@ -372,49 +387,62 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <!-- FIRMEN -->
 <section class="page" id="p-firmen">
-  <span class="badge">Für Firmen</span>
-  <h1>Sie zahlen für Werkzeuge, die Sie nicht nutzen.</h1>
-  <p class="lead">Wir richten sie ein. Und wo etwas fehlt, bauen wir es dazu.</p>
+  <span class="badge">Für Betriebe</span>
+  <h1>Weniger Zettel, weniger Nachfragen, schneller zur Rechnung.</h1>
+  <p class="lead"><span data-feld="produktname">Atlas</span> zeigt Ihrem Team, was ansteht, führt durch die Arbeit und macht aus dem fertigen Einsatz die Rechnung. Am PC und am Handy, später auch auf der Brille.</p>
   <div class="row"><a class="btn" href="#kontakt" data-anfrage="firma">Erstgespräch anfragen</a></div>
+  <figure class="geraete breit">
+    <img class="schirm" src="bilder/betrieb-leitstand.webp" width="1400" height="878" alt="Leitstand am PC: drei offene Meldungen, zwei laufende Aufträge, eine Maschine steht">
+    <img class="handy" src="bilder/betrieb-aufgaben.webp" width="560" height="1120" alt="Handy mit der Liste „Wartet auf dich“">
+    <figcaption>Echte Bilder aus der App, gefüllt mit einer erfundenen Beispielfirma.</figcaption>
+  </figure>
+  <p class="note"><strong>Ehrlicher Stand:</strong> Die Betriebsfunktionen sind gebaut und automatisch getestet, aber noch in keinem Betrieb im Einsatz. Wir suchen den ersten Betrieb, der sie mit uns ausprobiert.</p>
 
-  <h2>Angebote</h2>
-  <p class="legende"><span class="st ja">Testversion</span> schon zum Ausprobieren <span class="st arbeit">gebaut</span> programmiert, aber noch nicht in der Testversion und im Alltag noch nicht erprobt <span class="st plan">geplant</span> kommt später</p>
-  <div class="grid angebote">
-    <div class="hud"><h3>Wissensassistent</h3><p>Fragen an Ihre eigenen Unterlagen: Handbücher, Normen, Protokolle. <span class="st ja">Testversion</span></p></div>
-    <div class="hud"><h3>Prüf- und Ablaufchecklisten</h3><p>Schritt für Schritt geführt, mit Protokoll. <span class="st arbeit">gebaut</span></p></div>
-    <div class="hud"><h3>Beschriftete Anlagen</h3><p>Über jedem Bauteil stehen Bezeichnung und Daten, auch bei verdeckten Teilen. <span class="st arbeit">gebaut</span></p></div>
-    <div class="hud"><h3>Besprechungshilfe</h3><p>Mitschrift, Zusammenfassung und Aufgaben, wenn alle einverstanden sind. <span class="st arbeit">gebaut</span></p></div>
-    <div class="hud"><h3>Arbeitsplatz-Studios</h3><p>Ein Satz, und jeder Arbeitsplatz ist für die Aufgabe eingerichtet. <span class="st ja">Testversion</span></p></div>
+  <h2>Vom Anruf bis zur bezahlten Rechnung</h2>
+  <div class="zeile eng">
+    <ol class="schritte">
+      <li><strong>Einsatz anlegen</strong><br>Kunde, Ort, Termin und wer hinfährt. Notizen wie „Lieferanteneingang hinten“ sind gleich dabei.</li>
+      <li><strong>Vor Ort arbeiten</strong><br>Zeit läuft mit, Material wird vom Lager abgezogen, Fotos kommen dazu.</li>
+      <li><strong>Unterschreiben lassen</strong><br>Der Kunde unterschreibt am Handy, der Bericht ist als PDF fertig und danach nicht mehr änderbar.</li>
+      <li><strong>Rechnung schreiben</strong><br>Zeit und Material stehen schon drin. Der Abgleich mit dem Kontoauszug zeigt, wer bezahlt hat.</li>
+    </ol>
+    <div class="handys"><img loading="lazy" src="bilder/betrieb-einsatz.webp" width="560" height="1120" alt="Kundeneinsatz am Handy mit Adresse, Zeit und Material"><img loading="lazy" src="bilder/betrieb-rechnungen.webp" width="560" height="1120" alt="Rechnungen am Handy mit offenem und überfälligem Betrag"></div>
   </div>
 
-  <h2>In Entwicklung: für größere Betriebe</h2>
-  <p class="muted">Diese Bereiche sind gebaut, aber noch in keinem Betrieb erprobt.</p>
-  <div class="grid">
-    <div class="hud"><h3>Überblick</h3><p>Aufträge, Meldungen und Stillstände auf einen Blick, dazu ein Monatsbericht.</p></div>
-    <div class="hud"><h3>Team</h3><p>Schichtplan, Übergabe, Einarbeitung und Unterweisungen.</p></div>
-    <div class="hud"><h3>Lager und Einkauf</h3><p>Bestellungen mit Freigabe, Inventur und Etiketten.</p></div>
-    <div class="hud"><h3>Zugang</h3><p>Anmelden mit dem Firmenkonto, mit eigenen Rechten für die Leitung.</p></div>
-    <div class="hud"><h3>Werk und Anlagen</h3><p>Störungen mit Foto melden, Rundgänge, Wartung und Ersatzteile.</p></div>
-    <div class="hud"><h3>Qualität</h3><p>Messreihen, Chargen und Maßnahmen, die niemand vergisst.</p></div>
-    <div class="hud"><h3>Sicherheit</h3><p>Arbeitsfreigaben, Gefahrstoffe und Anwesenheit bei einer Räumung. Ersetzt keine Brandmeldeanlage.</p></div>
-    <div class="hud"><h3>Fernhilfe</h3><p>Wer Hilfe braucht, zeigt das Problem mit der Kamera.</p></div>
+  <h2>Was dazugehört</h2>
+  <p class="legende"><span class="st ja">Testversion</span> schon zum Ausprobieren, alles andere ist gebaut</p>
+  <div class="grid bereiche">
+    <div class="hud"><h3>Wissensassistent</h3><p>Fragen an Ihre eigenen Handbücher, Normen und Protokolle, mit Quelle. <span class="st ja">Testversion</span></p></div>
+    <div class="hud"><h3>Arbeitsplatz-Studios</h3><p>Ein Satz, und der Arbeitsplatz ist für die Aufgabe eingerichtet, auch für neue Leute. <span class="st ja">Testversion</span></p></div>
+    <div class="hud"><h3>Arbeitszeit</h3><p>Kommen, Pause und gehen am Handy, Zeitkonto und Liste für die Lohnverrechnung.</p></div>
+    <div class="hud"><h3>Schichten und Team</h3><p>Schichtplan, Urlaub, Einarbeitung und Unterweisungen. Fehlt jemand, steht es sofort da.</p></div>
+    <div class="hud"><h3>Kunden</h3><p>Verlauf, Notizen und die nächste fällige Wartung an einem Ort.</p></div>
+    <div class="hud"><h3>Lager und Einkauf</h3><p>Ersatzteile, Bestellungen mit Freigabe, Inventur und Etiketten.</p></div>
+    <div class="hud"><h3>Anlagen und Störungen</h3><p>Meldung mit Foto, Wartung, Rundgänge und Arbeitspläne Schritt für Schritt.</p></div>
+    <div class="hud"><h3>Qualität und Sicherheit</h3><p>Messreihen, Reklamationen, Gefahrstoffe und Arbeitsfreigaben.</p></div>
+    <div class="hud"><h3>Mehrere Standorte</h3><p>Leitstand, Aushang und Anmeldung mit dem Firmenkonto, getrennt nach Standort.</p></div>
+  </div>
+  <p class="muted klein">Caerulon ist keine Registrierkasse und ersetzt weder Steuerberatung noch Brandmeldeanlage.</p>
+
+  <div class="zeile">
+    <div><h2>Ihre Daten bleiben bei Ihnen</h2>
+      <p class="muted">Das Programm läuft auf einem Rechner in Ihrem Betrieb. Auf Wunsch läuft auch die KI lokal, dann verlässt für ihre Antworten keine Datei das Haus.</p></div>
+    <div><h2>Fair für Ihre Leute</h2>
+      <p class="muted">Die Produktion speichert nicht, wer wie viel geschafft hat. Im Schichtplan steht, dass jemand fehlt, aber nicht warum. Die Zeiterfassung schalten Sie selbst ein.</p></div>
   </div>
 
-  <h2>Ihre Unterlagen bleiben auf Ihrem Rechner</h2>
-  <p class="muted">Auf Wunsch läuft auch die KI lokal im Betrieb. Dann verlässt keine Datei das Haus, was den Datenschutz deutlich einfacher macht.</p>
-
-  <h2>Ablauf</h2>
+  <h2>So fangen wir an</h2>
   <div class="steps">
-    <div class="hud"><h3>Erstgespräch</h3><p>Was nutzen Sie, wo hakt es?</p></div>
-    <div class="hud"><h3>Analyse</h3><p>Welche Abläufe sich lohnen.</p></div>
-    <div class="hud"><h3>Einrichtung</h3><p>Vor Ort oder per Fernwartung.</p></div>
-    <div class="hud"><h3>Einschulung</h3><p>Ihr Team arbeitet selbstständig damit.</p></div>
-    <div class="hud"><h3>Betreuung</h3><p>Anpassungen, wenn sich etwas ändert.</p></div>
+    <div class="hud"><h3>Kennenlernen</h3><p>Was kostet bei Ihnen täglich Zeit?</p></div>
+    <div class="hud"><h3>Ansehen</h3><p>Sie sehen alles an einer Beispielfirma, bevor etwas eingerichtet wird.</p></div>
+    <div class="hud"><h3>Probelauf</h3><p>Ein einzelner Ablauf, Ihr bisheriger Weg läuft daneben weiter.</p></div>
+    <div class="hud"><h3>Einrichten</h3><p>Wir stellen ein, was sich bewährt hat, und zeigen es Ihrem Team.</p></div>
   </div>
 
-  <h2>Preise</h2>
-  <p class="muted">Auf Anfrage, je nach Umfang und Anzahl der Arbeitsplätze.</p>
-  <div class="row"><a class="btn" href="#kontakt" data-anfrage="firma">Erstgespräch anfragen</a></div>
+  <div class="hud schluss">
+    <div><h2>Passt das zu Ihrem Betrieb?</h2><p>Preise gibt es auf Anfrage, je nach Umfang und Anzahl der Arbeitsplätze.</p></div>
+    <a class="btn" href="#kontakt" data-anfrage="firma">Erstgespräch anfragen</a>
+  </div>
 </section>
 
 <!-- ROADMAP -->
@@ -425,19 +453,80 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <ol class="time">
     <li class="done"><small>Schon da</small><h3>Bis Version 0.8.0</h3><p class="muted">Steckt in der Testversion.</p><ul class="punkte"><li>Mit Atlas reden, auch mit Weckwort</li><li>Studios, Kurzbefehle und Fokusmodus</li><li>Ansehen: Bildschirm und Fotos erkennen, übersetzen, vorlesen</li><li>Insight-Agent, eigene Unterlagen und Live-Untertitel</li><li>Notizen, Listen und Karteikarten</li><li>Handy verbunden</li></ul></li>
     <li class="now"><small>Als Nächstes</small><h3>Version 0.10.0</h3><p class="muted">Fertig programmiert, noch nicht veröffentlicht.</p><ul class="punkte"><li>Atlas in der Android-App</li><li>Figur mit eigener Stimme und eigenem Wesen</li><li>Skins und Effekte</li><li>Diktieren: am Handy sprechen, am PC steht der Text</li><li>Kalender, Wetter, Musik, Steam und Discord per Satz</li></ul></li>
-    <li class=""><small>Danach</small><h3>Version 0.11.0</h3><p class="muted">Programmiert und automatisch getestet, auf echten Geräten noch nicht.</p><ul class="punkte"><li>Brille: Karten im Blickfeld, PC-Bildschirm, Zettel, Tafel und Widgets im Raum</li><li>Gedächtnis, Faktencheck, Dolmetscher und Klick-Agent</li><li>Hilfe im Gespräch, und Atlas versteht Bitten in eigenen Worten</li><li>Posteingang, Zeitreise, Formulare und aufgeräumte Dateien</li><li>Weitergeben zwischen PC, Handy und Brille</li><li>Eigene Mini-Apps, Galerie und eine Figur, die dazulernt</li><li>Gemeinsame Sitzung, Spiele und 3D-Teile</li><li>Effekte aus den eigenen Händen, Angriffe und Schutzschild</li><li>Brillen von Meta, Uhr- und Ringwerte</li><li>Bereich für größere Betriebe</li></ul></li>
-    <li class=""><small>Später</small><h3>Geplant</h3><p class="muted">Die Reihenfolge kann sich noch ändern.</p><ul class="punkte"><li>Alles auf echten Brillen testen, zuerst auf der Quest 3</li><li>Signiertes Setup, damit Windows nicht mehr warnt</li><li>Gehostete Variante für alle ohne starken PC</li><li>Eigene App für die Smartwatch</li><li>Öffentliche Galerie zum Teilen mit allen</li></ul></li>
+    <li class=""><small>Danach</small><h3>Version 0.11.0</h3><p class="muted">Programmiert und automatisch getestet, auf echten Geräten noch nicht.</p><ul class="punkte"><li>Papierkram, Verträge und Kontoauszug</li><li>Betriebe: Einsätze, Rechnungen, Arbeitszeit, Schichten und Leitstand</li><li>Hilfe im Gespräch, Faktencheck und Dolmetscher</li><li>Posteingang, Klick-Agent und aufgeräumte Dateien</li><li>Weitergeben zwischen PC, Handy und Brille</li><li>Brille: Karten im Blickfeld, PC-Bildschirm, Zettel und 3D-Teile</li><li>Brillen von Meta, Uhr- und Ringwerte</li><li>Eigene Mini-Apps, gemeinsame Sitzung und Galerie</li></ul></li>
+    <li class=""><small>Später</small><h3>Geplant</h3><p class="muted">Die Reihenfolge kann sich noch ändern.</p><ul class="punkte"><li>Erster Probelauf in einem echten Betrieb</li><li>Alles auf echten Brillen testen, zuerst auf der Quest 3</li><li>Signiertes Setup, damit Windows nicht mehr warnt</li><li>Gehostete Variante für alle ohne starken PC</li><li>Eigene App für die Smartwatch</li><li>Öffentliche Galerie zum Teilen mit allen</li></ul></li>
   </ol>
   <h2>Fünf Stufen, an denen wir uns messen</h2>
   <p class="muted">Eine Stufe ist erst geschafft, wenn sie im Alltag hält, und nicht schon, wenn sie programmiert ist.</p>
   <div class="grid" id="stufen"></div>
 </section>
 
+<!-- INVESTOREN -->
+<section class="page" id="p-investoren">
+  <span class="badge">Für Investoren und Partner</span>
+  <h1>Caerulon auf einen Blick</h1>
+  <p class="lead">Ein Assistent, der auf dem eigenen Rechner läuft und Alltag und Betrieb verbindet: am PC, am Handy und später auf der AR-Brille.</p>
+  <div class="row"><a class="btn" href="#kontakt" data-anfrage="partner">Gespräch anfragen</a><a class="btn ghost" href="#firmen">Lösung für Betriebe ansehen</a></div>
+
+  <h2>Worum es geht</h2>
+  <div class="grid">
+    <div class="hud"><h3>Das Problem</h3><p>Aufgaben, Zeiten und Rechnungen liegen auf Zetteln, in Tabellen und in vielen Programmen. Wer gerade die Hände voll hat, kann nirgends nachsehen.</p></div>
+    <div class="hud"><h3>Die Lösung</h3><p>Ein Programm, dem man einfach sagt, was man braucht. Es zeigt das Richtige auf dem Gerät, das gerade passt.</p></div>
+    <div class="hud"><h3>Für wen</h3><p>Betriebe mit Werkstatt, Lager oder Außendienst und alle, die ihren Papierkram und ihren PC leichter im Griff haben wollen.</p></div>
+  </div>
+
+  <h2>Was uns unterscheidet</h2>
+  <div class="grid">
+    <div class="hud"><h3>Daten vor Ort</h3><p>Programm und Daten liegen beim Nutzer, auf Wunsch auch die KI. Das spart laufende Serverkosten.</p></div>
+    <div class="hud"><h3>Bereit für die Brille</h3><p>Dieselbe Funktion wird für PC, Handy und Brille gebaut. Nützlich ist sie schon ohne Brille.</p></div>
+    <div class="hud"><h3>Der Mensch entscheidet</h3><p>Atlas überweist nie selbst und fragt, bevor er etwas kauft, sendet oder löscht.</p></div>
+  </div>
+
+  <h2>Wie wir Geld verdienen wollen</h2>
+  <div class="grid">
+    <div class="hud"><h3>Privat</h3><p>Einmal kaufen und behalten.</p></div>
+    <div class="hud"><h3>Abo</h3><p>Nur für alle, die rechenstarke Funktionen über unseren Server nutzen wollen.</p></div>
+    <div class="hud"><h3>Betriebe</h3><p>Einrichtung, Schulung und Betreuung, je nach Umfang.</p></div>
+  </div>
+  <p class="muted">Zurzeit ist alles kostenlos. Die <a href="#preise">vorläufigen Preise</a> können sich noch ändern.</p>
+
+  <h2>Wo wir stehen</h2>
+  <p class="muted">Stand 2. Jänner 2027</p>
+  <div class="stand">
+    <div class="hud"><h3>Geschafft</h3><ul>
+      <li>Testversion 0.8.0 für Windows und Android, auf Anfrage</li>
+      <li>Version 0.10.0 ist fertig programmiert, der Bereich für Betriebe ist gebaut</li>
+      <li>7.307 automatische Tests prüfen den Programmkern, alle bestanden</li>
+      <li>Eigener Belastungstest mit 5.000 erfundenen Mitarbeitern: 95 % der Antworten kamen in unter 42 Millisekunden</li>
+    </ul></div>
+    <div class="hud"><h3>Noch offen</h3><ul>
+      <li>Zahlende Kunden gibt es noch keine</li>
+      <li>Der erste Probelauf in einem echten Betrieb</li>
+      <li>Tests auf echten AR-Brillen, bisher nur im Simulator</li>
+      <li>Ein signiertes Setup, damit Windows nicht mehr warnt</li>
+    </ul></div>
+  </div>
+
+  <h2>Die nächsten Schritte</h2>
+  <ol class="schritte">
+    <li><strong>Testen</strong><br>Version 0.10.0 veröffentlichen und mit den ersten Nutzern verbessern.</li>
+    <li><strong>Erster Betrieb</strong><br>Einen Ablauf im echten Arbeitstag erproben.</li>
+    <li><strong>Brille</strong><br>Dieselben Abläufe auf der Quest 3 prüfen.</li>
+    <li><strong>Gründung</strong><br>Als Junior Company im Schuljahr <span data-feld="schuljahr">2027/28</span>.</li>
+  </ol>
+  <p class="note">Caerulon ist ein Schülerprojekt an der HTL Vöcklabruck und noch kein eingetragenes Unternehmen. Derzeit wird nichts verkauft. Wer dahintersteckt, steht auf der Seite <a href="#team">Team</a>.</p>
+
+  <div class="hud schluss">
+    <div><h2>Reden wir darüber</h2><p>Besonders hilft uns Kontakt zu Betrieben, die testen wollen, und Erfahrung mit Verkauf und Recht.</p></div>
+    <a class="btn" href="#kontakt" data-anfrage="partner">Gespräch anfragen</a>
+  </div>
+</section>
+
 <!-- TEAM -->
 <section class="page" id="p-team">
   <span class="badge">Team</span>
   <h1>Wer dahinter steckt</h1>
-  <p class="lead"><span data-feld="firmenname">Caerulon</span> ist eine Junior Company aus <span data-feld="ort">Gmunden, Oberösterreich</span>, Schuljahr <span data-feld="schuljahr">2027/28</span>.</p>
+  <p class="lead"><span data-feld="firmenname">Caerulon</span> kommt aus <span data-feld="ort">Gmunden, Oberösterreich</span> und soll im Schuljahr <span data-feld="schuljahr">2027/28</span> als Junior Company starten.</p>
   <div class="grid" id="teamgrid"></div>
   <h2>Wir suchen</h2>
   <div class="grid" id="suchgrid"></div>
@@ -491,7 +580,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="grid">
     <div class="hud"><h3>Gratis</h3><div class="price">0 €</div><p>Fremde Studios, Figuren und Checklisten nutzen.</p></div>
     <div class="hud"><h3>Vollversion</h3><div class="price">59 €</div><p>Einmalig. Eigener Schlüssel, Editor für eigene Studios und Figuren.</p></div>
-    <div class="hud"><h3>Gehostet</h3><div class="price">folgt</div><p>Für alle ohne eigenen Schlüssel und ohne starken PC. Details später.</p></div>
+    <div class="hud"><h3>Gehostet</h3><div class="price">folgt</div><p>Ein Abo für alle ohne starken PC. Mit eigenem starken PC brauchst du es nicht.</p></div>
+    <div class="hud"><h3>Betriebe</h3><div class="price">auf Anfrage</div><p>Einrichtung, Schulung und Betreuung, je nach Umfang. <a href="#firmen">Mehr für Betriebe</a></p></div>
   </div>
 </section>
 
@@ -518,7 +608,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <h1>Kontakt</h1>
   <p class="lead">Schreib uns an <strong data-feld="mail">office@caerulon.com</strong> oder nutze das Formular. Sitz: <span data-feld="ort">Gmunden, Oberösterreich</span>.</p>
   <form id="f-kontakt" data-form="kontakt">
-    <label>Anliegen<select name="Anliegen" id="anliegen"><option value="kontakt">Allgemeine Frage</option><option value="firmenanfrage">Erstgespräch für meinen Betrieb</option><option value="kontakt">Presse / Jury / Schule</option></select></label>
+    <label>Anliegen<select name="Anliegen" id="anliegen"><option value="kontakt">Allgemeine Frage</option><option value="firmenanfrage">Erstgespräch für meinen Betrieb</option><option value="partner">Investition oder Partnerschaft</option><option value="kontakt">Presse oder Schule</option></select></label>
     <label>Name<input name="Name" required autocomplete="name"></label>
     <label>E-Mail<input name="E-Mail" type="email" required autocomplete="email"></label>
     <label class="firma-only">Betrieb (optional)<input name="Betrieb" autocomplete="organization"></label>
@@ -567,7 +657,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <footer><div class="wrap">
   <span>© <span id="jahr"></span> <span data-feld="firmenname"></span> · <span data-feld="ort"></span></span>
-  <span><a href="#preise">Preise</a> · <a href="#faq">FAQ</a> · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></span>
+  <span><a href="#team">Team</a> · <a href="#preise">Preise</a> · <a href="#faq">FAQ</a> · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></span>
 </div></footer>
 
 <div id="edit" aria-label="Einstellungen testen">
@@ -580,7 +670,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <script>
 const STUFEN = [
-  ["PC-Kern","Server, PC-Client, Sprache, allgemeine KI, Studios.","täglich zwei Wochen selbst genutzt"],
+  ["PC-Kern","Programm am PC, Sprache, KI und Studios.","täglich zwei Wochen selbst genutzt"],
   ["Verkaufsfähig","Installer, Einstellungen, eigener Schlüssel, Lizenz, Figur, Skins.","der erste Fremde zahlt freiwillig"],
   ["Reichweite","Handy-App, Übergabe zwischen Geräten, Smart Home, Klick-Agent.","fünf Aufgaben klappen in 9 von 10 Versuchen"],
   ["Brille als Aufsatz","HUD-Karten, Checklisten im Blick, Untertitel.","dieselbe Funktion läuft ohne Umbau auf PC und Brille"],
@@ -604,8 +694,8 @@ function anwenden(){
   document.getElementById("suchgrid").innerHTML = SITE.gesucht.map(t=>`<div class="hud"><span class="tag">Wir suchen</span><h3>${esc(t.rolle)}</h3><p>${esc(t.text)}</p><p><a href="#kontakt">Melde dich</a></p></div>`).join("");
 }
 
-const SEITEN = ["start","produkt","firmen","roadmap","team","testversion","preise","faq","kontakt","impressum","datenschutz"];
-const TITEL = {start:"",produkt:"Produkt",firmen:"Für Firmen",roadmap:"Roadmap",team:"Team",testversion:"Testversion",preise:"Preise",faq:"FAQ",kontakt:"Kontakt",impressum:"Impressum",datenschutz:"Datenschutz"};
+const SEITEN = ["start","produkt","firmen","investoren","roadmap","team","testversion","preise","faq","kontakt","impressum","datenschutz"];
+const TITEL = {start:"",produkt:"Produkt",firmen:"Für Betriebe",investoren:"Für Investoren",roadmap:"Roadmap",team:"Team",testversion:"Testversion",preise:"Preise",faq:"FAQ",kontakt:"Kontakt",impressum:"Impressum",datenschutz:"Datenschutz"};
 function route(){
   let id = location.hash.slice(1); if(!SEITEN.includes(id)) id = "start";
   document.querySelectorAll(".page").forEach(p => p.classList.toggle("on", p.id==="p-"+id));
@@ -634,7 +724,7 @@ function formSetup(form){
     e.preventDefault();
     const d = new FormData(form); let body = "";
     for(const [k,v] of d) if(k && v) body += `${k}: ${v}\n`;
-    const betreff = {testversion:"Testversion",kontakt:"Kontakt",firmenanfrage:"Erstgespräch"}[typ()] + ` – ${SITE.produktname} / ${SITE.firmenname}`;
+    const betreff = {testversion:"Testversion",kontakt:"Kontakt",firmenanfrage:"Erstgespräch",partner:"Investition oder Partnerschaft"}[typ()] + ` – ${SITE.produktname} / ${SITE.firmenname}`;
     const a = document.createElement("a");
     a.href = `mailto:${SITE.mail}?subject=${encodeURIComponent(betreff)}&body=${encodeURIComponent(body)}`;
     a.click();
@@ -646,10 +736,10 @@ function formSetup(form){
   });
 }
 document.querySelectorAll("form[data-form]").forEach(formSetup);
-document.querySelectorAll("[data-anfrage=firma]").forEach(a => a.addEventListener("click", () => { const s=document.getElementById("anliegen"); if(s) s.selectedIndex=1; betrieb(); }));
+document.querySelectorAll("[data-anfrage]").forEach(a => a.addEventListener("click", () => { document.getElementById("anliegen").value = a.dataset.anfrage==="firma" ? "firmenanfrage" : "partner"; betrieb(); }));
 
 /* Das Feld „Betrieb“ nur bei Anfragen von Firmen */
-function betrieb(){ document.querySelector(".firma-only").hidden = document.getElementById("anliegen").value !== "firmenanfrage"; }
+function betrieb(){ document.querySelector(".firma-only").hidden = document.getElementById("anliegen").value === "kontakt"; }
 document.getElementById("anliegen").addEventListener("change", betrieb); betrieb();
 
 /* ?edit=1 – Live-Test, verbindlich bleibt die Config */
