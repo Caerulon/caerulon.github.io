@@ -154,6 +154,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 @media(max-width:860px){.geraete{max-width:620px}.stand,.aussehen{grid-template-columns:1fr}.handys{justify-self:start}}
 @media(max-width:760px){.funktionen .hud:last-child:nth-child(odd) ul{columns:1}}
 @media(max-width:480px){.geraete .schirm{width:100%}.geraete .handy,.geraete.breit .handy{width:36%;top:auto;bottom:0}.geraete figcaption,.geraete.breit figcaption{margin-top:120px;max-width:58%}.geraete.breit figcaption{margin-top:130px}}
+.film{padding:10px}.film video{width:100%;aspect-ratio:16/9;border-radius:10px;display:block;background:#000}.film p{margin:10px 6px 2px}
 .schluss{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:72px;padding:30px}.schluss h2{margin:0 0 .2em}
 .filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.filter input{flex:1 1 220px;max-width:320px;padding:9px 14px;font-size:.92rem}#treffer{margin:-6px 0 14px;font-size:.9rem}#treffer:empty{display:none}.filter button{font:inherit;font-size:.92rem;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:10px;padding:9px 15px;cursor:pointer}.filter button[aria-pressed=true]{background:var(--akzent);border-color:var(--akzent);color:#fff}
 #p-produkt .legende{margin-top:1.4em}
@@ -215,8 +216,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     </ul><div class="row"><a class="btn ghost" href="#firmen">Mehr für Betriebe</a></div></div>
   </div>
 
-  <h2>Atlas in 74 Sekunden</h2>
-  <div class="hud" style="padding:10px"><video id="demo" poster="bilder/demo.webp" controls preload="none" playsinline style="width:100%;aspect-ratio:16/9;border-radius:10px;display:block;background:#000"><source src="demo-klein.mp4" type="video/mp4" media="(max-width:860px)"><source src="demo.mp4" type="video/mp4"><track kind="captions" src="demo.vtt" srclang="de" label="Deutsch"></video><p style="margin:10px 6px 2px">Mit echten Bildern aus der App. „Vorschau“ heißt: programmiert, aber noch nicht in der Testversion. Der PC-Bildschirm ist nachgestellt, die Bilder der AR-Brille sind eine Simulation.</p></div>
+  <h2>Papierkram im Griff, in 48 Sekunden</h2>
+  <div class="hud film"><video id="video-privat" aria-label="Papierkram im Griff, in 48 Sekunden" poster="bilder/video-privat.webp" controls preload="none" playsinline><source src="video/privat-klein.mp4" type="video/mp4" media="(max-width:860px)"><source src="video/privat.mp4" type="video/mp4"><track kind="captions" src="video/privat.vtt" srclang="de" label="Deutsch"></video><p>Vorschau mit echten Aufnahmen aus der App und erfundenen Beispieldaten. Die gezeigten Funktionen sind gebaut, aber noch nicht in der Testversion.</p></div>
 
   <div class="zeile">
     <div><h2>Papierkram, der nicht liegen bleibt</h2>
@@ -397,6 +398,9 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <figcaption>Echte Bilder aus der App, gefüllt mit einer erfundenen Beispielfirma.</figcaption>
   </figure>
   <p class="note"><strong>Ehrlicher Stand:</strong> Die Betriebsfunktionen sind gebaut und automatisch getestet, aber noch in keinem Betrieb im Einsatz. Wir suchen den ersten Betrieb, der sie mit uns ausprobiert.</p>
+
+  <h2>Ein Arbeitstag in 63 Sekunden</h2>
+  <div class="hud film"><video id="video-betriebe" aria-label="Ein Arbeitstag in 63 Sekunden" poster="bilder/video-betriebe.webp" controls preload="none" playsinline><source src="video/betriebe-klein.mp4" type="video/mp4" media="(max-width:860px)"><source src="video/betriebe.mp4" type="video/mp4"><track kind="captions" src="video/betriebe.vtt" srclang="de" label="Deutsch"></video><p>Vorschau mit echten Aufnahmen aus der App und einer erfundenen Beispielfirma. Die gezeigten Funktionen sind gebaut, aber noch nicht in der Testversion.</p></div>
 
   <h2>Vom Anruf bis zur bezahlten Rechnung</h2>
   <div class="zeile eng">
@@ -701,7 +705,7 @@ function route(){
   document.querySelectorAll(".page").forEach(p => p.classList.toggle("on", p.id==="p-"+id));
   document.querySelectorAll("nav a").forEach(a => a.getAttribute("href")==="#"+id ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
   document.title = (TITEL[id]?TITEL[id]+" | ":"") + `${SITE.firmenname}: KI-Assistent für AR und PC`;
-  menueZu(); window.scrollTo(0,0);
+  document.querySelectorAll("video").forEach(x => x.pause()); menueZu(); window.scrollTo(0,0);
 }
 const nav = document.getElementById("nav");
 const menue = document.querySelector(".menu"), main = document.getElementById("main");
